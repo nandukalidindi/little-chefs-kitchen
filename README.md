@@ -57,27 +57,24 @@ Open **More → Backup, import, and reset** to download that data as JSON or rep
 
 ## Deploy
 
-The app is the `dist/` folder. No backend. These files are already in the repo:
+The app is the `dist/` folder. No backend, and the running site does not call Cursor or Origin. Favorites, notes, and the week stay in the phone.
+
+**GitHub Pages is the free home for this app.** `.github/workflows/pages.yml` builds on every push to `main` and publishes `dist`. It sets `VITE_BASE` from the repository name, so a project site at `https://<user>.github.io/<repo>/` loads its scripts and photos from the right path. The `404.html` copy lets an address like `/recipe/khichdi` open the app.
+
+Free GitHub Pages publishes public repositories. A private repository needs a paid GitHub plan before Pages will serve it. The cookbook source, including the recipe photos, is world-readable on a public repository. Notes and ratings are not in the repository.
+
+Create an empty public repository (no README), push this project to its `main` branch, then in the repository settings set Pages to **GitHub Actions**. The first push runs the workflow and prints the site URL.
+
+Other free static hosts work from the same `dist` folder. Build command: `npm run build`. Publish directory: `dist`.
 
 - `netlify.toml` and `public/_redirects` for Netlify and Cloudflare Pages
 - `vercel.json` for Vercel
-- a copy of `index.html` written to `dist/404.html` so GitHub Pages can open a recipe URL directly
 
-Build command everywhere: `npm run build`. Publish directory: `dist`.
+**Netlify.** Import the repo, or drag `dist` onto [Netlify Drop](https://app.netlify.com/drop).
 
-**Netlify.** Import the repo, or drag `dist` onto [Netlify Drop](https://app.netlify.com/drop). The included `netlify.toml` sets the build and the SPA redirect.
+**Vercel.** Import the repo. Framework preset Vite.
 
-**Vercel.** Import the repo. Framework preset Vite. `vercel.json` rewrites routes to `index.html`.
-
-**Cloudflare Pages.** Build `npm run build`, output `dist`. The `_redirects` file is copied into `dist`.
-
-**GitHub Pages.** For a project site (`https://<user>.github.io/<repo>/`) the asset paths need a prefix:
-
-```bash
-VITE_BASE=/<repo>/ npm run build
-```
-
-A user site (`https://<user>.github.io`) can use the default `VITE_BASE=/`. Push `dist` to the `gh-pages` branch, or upload it as a Pages artifact. The `404.html` copy is what lets `/recipe/khichdi` load the app instead of GitHub's 404.
+**Cloudflare Pages.** Build `npm run build`, output `dist`.
 
 The service worker and “Add to Home Screen” need HTTPS. `localhost` is the only exception, and only on the computer where the dev server is running.
 
