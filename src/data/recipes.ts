@@ -1,0 +1,1525 @@
+import type { Recipe } from "../types";
+
+/**
+ * The recipe book.
+ *
+ * To add a recipe: append one object to this array and add a photo at
+ * photos/<id>.jpg (png and webp work too). Restart the dev server so the
+ * photo is resized. Keep amounts, steps, sources, and links as published.
+ */
+export const RECIPES: Recipe[] = [
+  {
+    "id": "pancakes",
+    "name": "Banana Spinach Pancakes",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "5 min",
+    "cook": "15 min",
+    "mins": 20,
+    "serves": "4",
+    "why": "Bright green, naturally sweet from banana, and soft enough to tear and dip.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "2 cups lightly packed baby spinach",
+      "2 small very ripe bananas (about 1 cup sliced)",
+      "2 large eggs",
+      "¾ cup milk",
+      "1 tsp vanilla extract",
+      "1 tbsp ground flaxseed",
+      "1½ tsp baking powder",
+      "1 tsp cinnamon",
+      "1 cup whole wheat flour",
+      "Coconut oil or unsalted butter, for the pan"
+    ],
+    "steps": [
+      {
+        "t": "Blend",
+        "d": "Everything except the flour goes in the blender; blend on high 20–30 sec until no spinach flecks show."
+      },
+      {
+        "t": "Add the flour",
+        "d": "Stir or pulse in the flour until just combined; don’t over-mix."
+      },
+      {
+        "t": "Cook side one",
+        "d": "Oil a pan over medium heat, pour small rounds and cook 3–4 min, until bubbles form and the top is mostly set."
+      },
+      {
+        "t": "Flip",
+        "d": "Cook 3 min more, until cooked through."
+      },
+      {
+        "t": "Serve",
+        "d": "Warm with fruit; keep a batch warm in a 275°F oven while you finish."
+      }
+    ],
+    "tip": "Cut into strips or small squares. Serve with mashed berries or plain yogurt to dip instead of syrup.",
+    "store": "Fridge 3 days; freeze with parchment between layers, reheat in the toaster.",
+    "swap": "Add a handful of blueberries to the batter, or swap spinach for kale.",
+    "src": "https://www.yummytoddlerfood.com/banana-spinach-pancakes/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Banana Spinach Pancakes (video)",
+      "href": "https://www.youtube.com/watch?v=lrhlzc026Kc",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "oatcups",
+    "name": "Baked Oatmeal Cups",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "10 min",
+    "mins": 20,
+    "serves": "12 cups",
+    "why": "Porridge she can hold: chewy, cinnamon-sweet bites she feeds herself.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "½ cup rolled oats, ground (or quick oats)",
+      "1 tbsp chia seeds",
+      "¼ tsp cinnamon",
+      "½ tsp vanilla extract",
+      "2 tbsp raisins or other dried fruit, snipped small",
+      "1 tsp maple syrup or honey (optional)",
+      "¾ cup milk, warmed until hot (not boiling)"
+    ],
+    "steps": [
+      {
+        "t": "Heat the oven",
+        "d": "375°F; grease silicone molds or a mini muffin tin."
+      },
+      {
+        "t": "Mix the dry",
+        "d": "Oats, chia, cinnamon, vanilla, raisins and sweetener into a bowl."
+      },
+      {
+        "t": "Soak",
+        "d": "Stir in the hot milk and let it sit 5 min."
+      },
+      {
+        "t": "Fill and bake",
+        "d": "About 1 tbsp per cup; bake 10–14 min, until set and golden at the edges."
+      },
+      {
+        "t": "Cool",
+        "d": "5–10 min in the pan, then on a rack. Serve warm or chilled."
+      }
+    ],
+    "tip": "Snip raisins into small bits; whole ones are sticky and easy to choke on. Honey is fine now that she’s over 12 months.",
+    "store": "Fridge up to 5 days; freezes well, thaw overnight.",
+    "swap": "Stir in mashed banana or diced soft pear instead of raisins.",
+    "src": "https://www.yummytoddlerfood.com/baked-oatmeal-cups/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Baked Oatmeal Cups (video)",
+      "href": "https://www.youtube.com/watch?v=-vBZ5rTMHKc",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "eggmuffins",
+    "name": "Mini Egg Muffins with Cheese & Veggies",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "16 min",
+    "mins": 26,
+    "serves": "12 mini",
+    "why": "Fluffy, cheesy and bite-size, with veggies hidden in plain sight.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 tbsp onion, grated (or ¼ tsp onion powder)",
+      "½ cup butternut squash, finely grated (or broccoli, carrot or spinach)",
+      "2 eggs, lightly beaten",
+      "½ cup cottage cheese, drained",
+      "¼ cup shredded cheddar",
+      "2 tbsp grated Parmesan"
+    ],
+    "steps": [
+      {
+        "t": "Prep the tin",
+        "d": "Oven to 350°F; grease 12 mini muffin cups very well."
+      },
+      {
+        "t": "Mix",
+        "d": "Stir everything together in a bowl."
+      },
+      {
+        "t": "Fill",
+        "d": "Spoon into the cups, about to the brim."
+      },
+      {
+        "t": "Bake",
+        "d": "18–20 min, until firm and golden at the edges."
+      },
+      {
+        "t": "Rest",
+        "d": "5 min in the pan; run a knife around to release."
+      }
+    ],
+    "tip": "Halve or quarter each muffin and check the centre is fully set.",
+    "store": "Fridge 3–4 days; freeze and microwave briefly to reheat.",
+    "swap": "Use leftover roasted veg, or add a pinch of mild paprika.",
+    "src": "https://www.yummytoddlerfood.com/egg-and-cheese-mini-muffins/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Mini Egg Muffins (recipe video)",
+      "href": "https://content.jwplatform.com/videos/ga5HAkeE.mp4",
+      "site": "Yummy Toddler Food video"
+    }
+  },
+  {
+    "id": "ragidosa",
+    "name": "Instant Ragi Dosa",
+    "cat": "Breakfast",
+    "cuisine": "Indian",
+    "prep": "5 min",
+    "cook": "20 min",
+    "mins": 25,
+    "serves": "15 dosas",
+    "why": "Lacy, crisp-edged and fun to tear; ragi brings iron and calcium.",
+    "photo": "Hebbars Kitchen",
+    "ing": [
+      "1 cup rice flour",
+      "½ cup ragi (finger millet) flour",
+      "¼ cup coarse rava (semolina)",
+      "1 tsp cumin",
+      "1 tsp salt",
+      "3 cups water, plus about 1 cup to thin",
+      "½ onion, finely chopped",
+      "½ carrot, grated",
+      "2 chillies, finely chopped",
+      "A few curry leaves, chopped",
+      "2 tbsp coriander, finely chopped",
+      "1 inch ginger, grated",
+      "Oil, for roasting"
+    ],
+    "steps": [
+      {
+        "t": "Whisk the batter",
+        "d": "Rice flour, ragi flour, rava, cumin, salt and 3 cups water, with no lumps."
+      },
+      {
+        "t": "Add the veg",
+        "d": "Onion, carrot, chillies, curry leaves, coriander and ginger."
+      },
+      {
+        "t": "Thin it",
+        "d": "Add about 1 cup more water for a thin, pourable batter."
+      },
+      {
+        "t": "Pour",
+        "d": "Pour onto a very hot pan."
+      },
+      {
+        "t": "Roast",
+        "d": "Drizzle 1 tsp oil and roast about 2 min, until crisp."
+      }
+    ],
+    "tip": "Leave out the chillies and use a pinch of salt for her batch. A slightly thicker batter gives a softer dosa that’s easier to chew; tear into strips.",
+    "store": "Best fresh; batter keeps a day in the fridge.",
+    "swap": "Serve with mild coconut chutney or plain yogurt to dip.",
+    "src": "https://hebbarskitchen.com/instant-ragi-dosa-recipe-finger-millet/",
+    "site": "Hebbars Kitchen",
+    "video": {
+      "title": "Instant Ragi Dosa (video)",
+      "href": "https://www.youtube.com/watch?v=I6DgNRcVN84",
+      "site": "YouTube · Hebbars Kitchen"
+    }
+  },
+  {
+    "id": "upma",
+    "name": "Vegetable Rava Upma",
+    "cat": "Breakfast",
+    "cuisine": "Indian",
+    "prep": "5 min",
+    "cook": "20 min",
+    "mins": 25,
+    "serves": "3",
+    "why": "Soft, fluffy, buttery semolina with peas: easy to scoop and to pinch.",
+    "photo": "Cook with Manali",
+    "ing": [
+      "1 cup sooji/rava (182 g)",
+      "1½ tbsp oil or ghee",
+      "1 tsp mustard seeds",
+      "Generous pinch of hing",
+      "7–8 raw cashews, broken",
+      "1 tsp chana dal, soaked 10 min",
+      "1 tsp urad dal, soaked 10 min",
+      "1 tsp chopped ginger",
+      "1 small red onion, chopped (70 g)",
+      "1 green chili, chopped",
+      "12 curry leaves",
+      "3 tbsp green peas (frozen)",
+      "3 cups water",
+      "¾ tsp salt",
+      "1 tbsp chopped cilantro",
+      "1 tsp lemon juice",
+      "1 tsp ghee",
+      "Lemon wedges, to serve"
+    ],
+    "steps": [
+      {
+        "t": "Roast the rava",
+        "d": "Dry-roast on medium 5–6 min, stirring, until fragrant. Set aside."
+      },
+      {
+        "t": "Temper",
+        "d": "Heat oil, pop mustard seeds, then add hing, cashews, both dals and ginger for 1 min."
+      },
+      {
+        "t": "Onion and peas",
+        "d": "Add onion, chili and curry leaves for 2–3 min, then peas for 2 min."
+      },
+      {
+        "t": "Boil the water",
+        "d": "Add 3 cups water, salt, cilantro and lemon juice; bring to a boil."
+      },
+      {
+        "t": "Add rava slowly",
+        "d": "Rain it in a little at a time, stirring one way to avoid lumps."
+      },
+      {
+        "t": "Steam",
+        "d": "Cover on low 2 min; off the heat, stir in ghee, cover 1 min, then fluff."
+      }
+    ],
+    "tip": "Leave out the cashews (whole nuts are a choking hazard) or grind them fine, skip the green chili, and salt her portion lightly.",
+    "store": "Fridge 2 days; sprinkle with water and warm to soften.",
+    "swap": "Add grated carrot or finely chopped beans with the peas.",
+    "src": "https://www.cookwithmanali.com/upma/",
+    "site": "Cook with Manali",
+    "video": {
+      "title": "Upma (recipe video)",
+      "href": "https://content.jwplatform.com/videos/vufjuiPn.mp4",
+      "site": "Cook with Manali video"
+    }
+  },
+  {
+    "id": "chilla",
+    "name": "Moong Dal Chilla",
+    "cat": "Breakfast",
+    "cuisine": "Indian",
+    "prep": "15 min + 4 h soak",
+    "cook": "15 min",
+    "mins": 30,
+    "serves": "8 chillas",
+    "why": "Savory protein crepes, soft in the middle, perfect rolled or cut into strips.",
+    "photo": "Cook with Manali",
+    "ing": [
+      "1 cup yellow moong dal (200 g)",
+      "1 tsp cumin seeds",
+      "1–2 green chilies",
+      "½ inch ginger",
+      "¾–1 tsp salt",
+      "½ cup + 4–5 tbsp water, to grind",
+      "⅓ cup red onion, finely chopped",
+      "¼ cup cilantro, finely chopped",
+      "¼ cup carrots, grated",
+      "⅛ tsp ajwain",
+      "⅛ tsp turmeric",
+      "Oil, about 1–1½ tsp per chilla"
+    ],
+    "steps": [
+      {
+        "t": "Soak",
+        "d": "Rinse the dal 2–3 times and soak 3–4 h or overnight; drain."
+      },
+      {
+        "t": "Grind",
+        "d": "Blend with cumin, chili, ginger, salt and the water to a thick, pourable batter."
+      },
+      {
+        "t": "Add the veg",
+        "d": "Stir in onion, cilantro, carrot, ajwain and turmeric."
+      },
+      {
+        "t": "Spread",
+        "d": "On a hot oiled pan, pour a ladle in the centre and spread outward in circles to 6–7 inches; oil the edges."
+      },
+      {
+        "t": "Cook both sides",
+        "d": "Until lightly golden, flip and press until cooked through."
+      }
+    ],
+    "tip": "Skip the chili and use a pinch of salt for her batter. Make them small and thin, then cut into strips she can grab.",
+    "store": "Batter keeps 1–2 days in the fridge; cooked chillas 1 day.",
+    "swap": "Fill with grated paneer or spinach and roll up.",
+    "src": "https://www.cookwithmanali.com/moong-dal-chilla/",
+    "site": "Cook with Manali"
+  },
+  {
+    "id": "khichdi",
+    "name": "Moong Dal Khichdi",
+    "cat": "Mains",
+    "cuisine": "Indian",
+    "prep": "20 min",
+    "cook": "20 min",
+    "mins": 40,
+    "serves": "3",
+    "why": "The ultimate comfort bowl: mushy rice and dal with ghee and gentle spice.",
+    "photo": "Cook with Manali",
+    "ing": [
+      "½ cup rice",
+      "½ cup moong dal (dhuli)",
+      "¼ tsp turmeric",
+      "1 tsp salt",
+      "⅛ tsp hing",
+      "1 tsp ghee",
+      "1 tsp oil",
+      "½ tsp cumin seeds",
+      "½ tsp mustard seeds",
+      "1 tsp ginger, finely chopped",
+      "1 green chili, finely chopped",
+      "1 large tomato, chopped",
+      "¼ cup green peas",
+      "Salt, to taste"
+    ],
+    "steps": [
+      {
+        "t": "Soak",
+        "d": "Rice and dal together in water for 20 min; drain."
+      },
+      {
+        "t": "Pressure cook",
+        "d": "With 3½–4 cups water, salt, turmeric and hing, until very soft and mushy."
+      },
+      {
+        "t": "Temper",
+        "d": "Heat ghee and oil; add cumin and mustard seeds until they sizzle and pop."
+      },
+      {
+        "t": "Aromatics",
+        "d": "Ginger and chili for 30 sec, then tomato and peas for 2 min."
+      },
+      {
+        "t": "Combine",
+        "d": "Stir in the rice and dal, adjust salt, finish with cilantro and a little ghee."
+      }
+    ],
+    "tip": "Leave out the chili and take her portion out before adding salt. Mash the peas and let it cool to warm.",
+    "store": "Fridge 2 days; add hot water when reheating, it thickens.",
+    "swap": "Add diced carrot, pumpkin or spinach to the cooker.",
+    "src": "https://www.cookwithmanali.com/moong-dal-khichdi/",
+    "site": "Cook with Manali",
+    "video": {
+      "title": "Moong dal khichdi, two ways (similar recipe)",
+      "href": "https://www.youtube.com/watch?v=P4i9jKiJZTk",
+      "site": "YouTube · Hebbars Kitchen"
+    }
+  },
+  {
+    "id": "palak",
+    "name": "Palak Paneer",
+    "cat": "Mains",
+    "cuisine": "Indian",
+    "prep": "15 min",
+    "cook": "25 min",
+    "mins": 40,
+    "serves": "4",
+    "why": "Creamy green sauce with soft paneer cubes she can pick up.",
+    "photo": "Cook with Manali",
+    "ing": [
+      "350 g spinach",
+      "1 medium tomato",
+      "5 large garlic cloves (3 whole, 2 chopped)",
+      "1 inch ginger",
+      "1 green chili",
+      "3 raw cashews, soaked 5 min (optional)",
+      "1½ tbsp oil",
+      "1 large onion, finely chopped",
+      "½ cup water",
+      "¾–1 tsp garam masala",
+      "¼ tsp turmeric",
+      "¼ tsp red chili powder",
+      "¾ tsp salt",
+      "2–3 tbsp heavy cream",
+      "225 g paneer, cubed",
+      "½ tbsp kasuri methi, crushed",
+      "Lemon juice, to taste"
+    ],
+    "steps": [
+      {
+        "t": "Blanch",
+        "d": "Spinach in salted boiling water 2–3 min, then into ice water."
+      },
+      {
+        "t": "Purée",
+        "d": "Drained spinach with tomato, 3 garlic cloves, ginger, chili (and cashews) until smooth."
+      },
+      {
+        "t": "Sauté",
+        "d": "Chopped garlic in oil, then the onion 2–3 min until soft."
+      },
+      {
+        "t": "Simmer",
+        "d": "Add the purée and ½ cup water; cover and cook 10 min, stirring."
+      },
+      {
+        "t": "Spice",
+        "d": "Garam masala, turmeric, chili powder and salt for 1 min."
+      },
+      {
+        "t": "Finish",
+        "d": "Cream and paneer, simmer 3 min; off heat add kasuri methi and lemon."
+      }
+    ],
+    "tip": "Skip the green chili and red chili powder, and cut the salt. The soaked cashews are blended, so they’re safe. Cut paneer into small strips.",
+    "store": "Fridge 3 days; freezes well without the paneer.",
+    "swap": "Serve over soft rice or with torn roti to scoop.",
+    "src": "https://www.cookwithmanali.com/palak-paneer/",
+    "site": "Cook with Manali",
+    "video": {
+      "title": "Palak Paneer (recipe video)",
+      "href": "https://content.jwplatform.com/videos/WUJiA36J.mp4",
+      "site": "Cook with Manali video"
+    }
+  },
+  {
+    "id": "curdrice",
+    "name": "Curd Rice",
+    "cat": "Mains",
+    "cuisine": "Indian",
+    "prep": "15 min",
+    "cook": "10 min",
+    "mins": 25,
+    "serves": "4",
+    "why": "Cool, creamy and tangy: the South Indian bowl toddlers ask for again.",
+    "photo": "Cook with Manali",
+    "ing": [
+      "1 cup rice (200 g)",
+      "3 cups water",
+      "½ tsp salt",
+      "1½–2 cups plain yogurt, whisked",
+      "½ cup milk",
+      "⅓ cup grated carrot",
+      "1–2 tbsp chopped cilantro",
+      "1–2 green chilies, finely chopped",
+      "1½ tbsp oil",
+      "1 tsp mustard seeds",
+      "1 tsp urad dal",
+      "1 tsp ginger, finely chopped",
+      "8–10 curry leaves",
+      "2 dried red chilies"
+    ],
+    "steps": [
+      {
+        "t": "Cook the rice",
+        "d": "Pressure cook with water and salt until very soft; let pressure drop."
+      },
+      {
+        "t": "Mash and cool",
+        "d": "Mash lightly and cool completely in a bowl."
+      },
+      {
+        "t": "Add the curd",
+        "d": "Mix in yogurt and milk, then carrot, cilantro and chili."
+      },
+      {
+        "t": "Temper",
+        "d": "Heat oil, pop mustard seeds, add urad dal until golden, then ginger, curry leaves and red chilies until crisp."
+      },
+      {
+        "t": "Finish",
+        "d": "Pour the tempering over the rice, mix, and chill a few hours."
+      }
+    ],
+    "tip": "Leave out the green and red chilies, and pick out the curry leaves from her bowl. Serve cool, not fridge-cold, and skip pomegranate arils.",
+    "store": "Fridge 1–2 days; stir in a splash of milk as it firms up.",
+    "swap": "Stir in grated cucumber or mashed banana for a sweet version.",
+    "src": "https://www.cookwithmanali.com/curd-rice/",
+    "site": "Cook with Manali"
+  },
+  {
+    "id": "meatballs",
+    "name": "Turkey Sweet Potato Meatballs",
+    "cat": "Mains",
+    "cuisine": "Italian",
+    "prep": "10 min",
+    "cook": "24 min",
+    "mins": 34,
+    "serves": "24 meatballs",
+    "why": "Tender, slightly sweet and just right for little fingers to dunk in sauce.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 lb ground turkey",
+      "½ cup Italian-flavored breadcrumbs",
+      "½ cup shredded sweet potato",
+      "½ cup shredded or grated Parmesan",
+      "1 egg"
+    ],
+    "steps": [
+      {
+        "t": "Prep the pan",
+        "d": "Oven to 400°F; line a rimmed sheet and coat with nonstick spray."
+      },
+      {
+        "t": "Mix",
+        "d": "Combine everything with clean hands."
+      },
+      {
+        "t": "Roll",
+        "d": "Scoop 1-tbsp portions and roll into balls."
+      },
+      {
+        "t": "Bake",
+        "d": "18–20 min, until golden and cooked through."
+      },
+      {
+        "t": "Serve",
+        "d": "Warm, plain or in marinara."
+      }
+    ],
+    "tip": "Quarter each meatball and check it’s cooked through. Plain breadcrumbs with a pinch of oregano keep the salt down.",
+    "store": "Fridge 3–4 days; freeze on a tray, then bag.",
+    "swap": "Use ground chicken, or simmer in a no-salt tomato sauce.",
+    "src": "https://www.yummytoddlerfood.com/turkey-sweet-potato-meatballs/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Turkey Sweet Potato Baby Meatballs (video)",
+      "href": "https://www.youtube.com/watch?v=63HZ446jvpo",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon Bites",
+    "cat": "Mains",
+    "cuisine": "American",
+    "prep": "5 min",
+    "cook": "5 min",
+    "mins": 10,
+    "serves": "4",
+    "why": "Ten-minute, flaky, lightly spiced bites full of omega-3s.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "16 oz wild salmon, in 1-inch pieces",
+      "1 tbsp olive oil",
+      "½ tsp garlic powder",
+      "½ tsp paprika",
+      "½ tsp oregano",
+      "½ tsp cayenne pepper (optional)",
+      "¼ tsp salt",
+      "⅛ tsp black pepper",
+      "Lemon, parsley or dips (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Season",
+        "d": "Toss the salmon with the oil and spices in a bowl."
+      },
+      {
+        "t": "Heat the air fryer",
+        "d": "400°F; spray the rack with oil."
+      },
+      {
+        "t": "Cook",
+        "d": "About 6 min, shaking halfway."
+      },
+      {
+        "t": "Or oven or pan",
+        "d": "Bake at 400°F for 10–12 min, or pan-fry 6–8 min on medium-low, turning once."
+      },
+      {
+        "t": "Serve",
+        "d": "Warm with lemon or a dip."
+      }
+    ],
+    "tip": "Skip the cayenne. Feel each piece for pin bones and flake it into smaller pieces for her.",
+    "store": "Fridge 2 days; good cold, flaked into rice.",
+    "swap": "Dip in plain yogurt with dill.",
+    "src": "https://www.yummytoddlerfood.com/salmon-bites/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Salmon Bites: air fryer, oven, stovetop (video)",
+      "href": "https://www.youtube.com/watch?v=IhFYK1i-vQc",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "quinoa",
+    "name": "Quinoa Fried Rice",
+    "cat": "Mains",
+    "cuisine": "Asian-inspired",
+    "prep": "10 min",
+    "cook": "15 min",
+    "mins": 25,
+    "serves": "6",
+    "why": "A colourful skillet of soft quinoa, egg and veg she can rake up with a spoon.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 tbsp toasted sesame oil",
+      "2 garlic cloves, minced",
+      "1½ cups frozen shelled edamame",
+      "1 cup shredded carrots",
+      "3 cups cooked quinoa",
+      "2 eggs, lightly beaten (optional)",
+      "¼–½ cup teriyaki sauce",
+      "½ cup roasted cashews or peanuts, finely minced (optional)",
+      "Green onion, cilantro, lime (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Garlic",
+        "d": "Heat sesame oil in a large skillet on medium-high; cook garlic 2–3 min."
+      },
+      {
+        "t": "Veg",
+        "d": "Add edamame and carrots; cook 4–6 min until the carrots are soft."
+      },
+      {
+        "t": "Quinoa",
+        "d": "Stir in quinoa and cook 4–5 min, until hot."
+      },
+      {
+        "t": "Egg",
+        "d": "Push aside, scramble the eggs in the space 3–4 min."
+      },
+      {
+        "t": "Sauce",
+        "d": "Drizzle teriyaki over, stir and taste."
+      }
+    ],
+    "tip": "Teriyaki is salty: sauce the adults’ plates and give her a few drops. Leave off the nuts, or grind to a powder. Smash the edamame.",
+    "store": "Fridge 3–4 days.",
+    "swap": "Use leftover rice, and add peas or diced tofu.",
+    "src": "https://www.yummytoddlerfood.com/shortcut-quinoa-fried-rice/",
+    "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "risotto",
+    "name": "Butternut Squash Risotto",
+    "cat": "Mains",
+    "cuisine": "Italian",
+    "prep": "15 min",
+    "cook": "25 min",
+    "mins": 40,
+    "serves": "4–6",
+    "why": "Sunny orange, velvety and mildly sweet, with Parmesan on top.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "4 cups diced butternut squash",
+      "½ cup diced onion",
+      "1 tbsp olive oil",
+      "½ tsp salt",
+      "2 cups cooked short grain brown rice",
+      "½ cup reduced-sodium broth",
+      "Parmesan (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Roast",
+        "d": "Squash and onion with oil and salt at 375°F for 25–30 min, until very soft."
+      },
+      {
+        "t": "Purée",
+        "d": "Blend with the broth to a thick, creamy sauce."
+      },
+      {
+        "t": "Combine",
+        "d": "Stir into the warm rice; top with Parmesan."
+      }
+    ],
+    "tip": "Use low-sodium broth and skip the extra salt for her portion. It’s naturally soft, so serve on a preloaded spoon.",
+    "store": "Fridge 3–4 days; the sauce freezes well on its own.",
+    "swap": "Stir in shredded chicken or peas for more protein.",
+    "src": "https://www.yummytoddlerfood.com/shortcut-butternut-squash-risotto/",
+    "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "nuggets",
+    "name": "Crispy Baked Chicken Nuggets",
+    "cat": "Mains",
+    "cuisine": "American",
+    "prep": "15 min",
+    "cook": "14 min",
+    "mins": 29,
+    "serves": "4",
+    "why": "Crunchy outside, tender inside, made for dipping.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 lb chicken breast or tenders",
+      "1 egg, lightly beaten",
+      "⅓ cup all-purpose flour",
+      "1¼ cups panko",
+      "¼ tsp salt"
+    ],
+    "steps": [
+      {
+        "t": "Heat the oven",
+        "d": "425°F with a greased wire rack on a rimmed sheet."
+      },
+      {
+        "t": "Cut",
+        "d": "Chicken into even bite-size pieces (kitchen shears work well)."
+      },
+      {
+        "t": "Set up",
+        "d": "Flour, egg, and panko mixed with salt in three shallow bowls."
+      },
+      {
+        "t": "Coat and bake",
+        "d": "Flour, egg, then crumbs; bake 14–15 min until fully cooked."
+      },
+      {
+        "t": "Serve",
+        "d": "Warm or room temperature with a dip."
+      }
+    ],
+    "tip": "Cut into thin strips across the grain so they’re easy to chew, and check there’s no pink inside.",
+    "store": "Fridge 3 days; freeze baked and reheat in the oven to keep them crisp.",
+    "swap": "Mix a little grated Parmesan into the panko.",
+    "src": "https://www.yummytoddlerfood.com/baked-chicken-nuggets/",
+    "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "butter",
+    "name": "Instant Pot Butter Chicken",
+    "cat": "Mains",
+    "cuisine": "Indian",
+    "prep": "5 min",
+    "cook": "10 min + release",
+    "mins": 25,
+    "serves": "6",
+    "why": "Mellow, creamy tomato sauce and fall-apart chicken over rice: the gentlest way into Indian curry.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "14.5 oz can fire-roasted crushed tomatoes (without chili peppers)",
+      "1 tbsp grated fresh ginger (from about a 1¼-inch piece)",
+      "2 garlic cloves, minced (or 1 tsp garlic powder)",
+      "1 tsp garam masala",
+      "1 tsp kosher salt (optional)",
+      "1 lb boneless skinless chicken thighs, trimmed",
+      "2 tbsp unsalted butter, cut into cubes",
+      "¼ cup heavy cream",
+      "2 cups fully cooked rice",
+      "Lime juice, chopped cilantro and/or naan, to serve (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Stir the sauce",
+        "d": "Tomatoes, ginger, garlic, garam masala and salt (if using) in the Instant Pot."
+      },
+      {
+        "t": "Add the chicken",
+        "d": "Nestle the thighs into the tomato mixture, lock the lid and cook on high pressure 10 min."
+      },
+      {
+        "t": "Release",
+        "d": "Press cancel, natural release 10 min, then quick-release any pressure left."
+      },
+      {
+        "t": "Shred",
+        "d": "Lift out the chicken and chip it with kitchen scissors or shred with two forks."
+      },
+      {
+        "t": "Enrich",
+        "d": "Stir the butter and cream into the sauce, then return the chicken."
+      },
+      {
+        "t": "Serve",
+        "d": "Over rice, with plain yogurt, thin cucumber, lime, cilantro or naan."
+      }
+    ],
+    "tip": "Leave the salt out for her and shred the chicken small. Cut cucumber into thin spears, not coins. Cool to warm before serving.",
+    "store": "Fridge 3 days; freezes well in portions.",
+    "swap": "Stir through cooked peas, or serve with soft naan strips for scooping.",
+    "src": "https://www.yummytoddlerfood.com/easy-instant-pot-butter-chicken/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Instant Pot Butter Chicken (video)",
+      "href": "https://www.youtube.com/watch?v=YepxVn_Ogwo",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "curry",
+    "name": "Chicken Cauliflower Curry",
+    "cat": "Mains",
+    "cuisine": "Indian",
+    "prep": "15 min",
+    "cook": "25 min",
+    "mins": 40,
+    "serves": "4 large",
+    "why": "Mild, creamy and veggie-loaded: pumpkin, carrot and blended cauliflower in a coconut sauce.",
+    "photo": "My Kids Lick the Bowl",
+    "ing": [
+      "600 g chicken breast (1 lb), diced",
+      "2 tbsp oil",
+      "1 brown onion, finely diced",
+      "2–3 tbsp curry spice mix for kids (recipe below)",
+      "3 tbsp tomato paste (50 g)",
+      "1½ cups cubed pumpkin (200 g)",
+      "1 cup grated carrot (200 g)",
+      "1½ cups cauliflower florets (150 g)",
+      "1 can coconut milk (400 ml)",
+      "1 cup chicken stock or water",
+      "1 tbsp vinegar",
+      "1 tbsp soy sauce",
+      "2 handfuls baby spinach",
+      "Curry spice mix for kids: 6 tbsp ground coriander, 3 tbsp cumin powder, 3 tbsp turmeric, 2 tbsp yellow mustard seeds, 1 tbsp garlic powder, 1 tbsp ground ginger, 1 tbsp sweet paprika; shake together in an airtight jar"
+    ],
+    "steps": [
+      {
+        "t": "Prep",
+        "d": "Dice the chicken and onion, grate the carrot, cube the pumpkin, roughly chop the cauliflower."
+      },
+      {
+        "t": "Cauliflower coconut milk",
+        "d": "Blend the cauliflower with the coconut milk until completely smooth."
+      },
+      {
+        "t": "Soften the onion",
+        "d": "Heat oil in a large lidded pan; cook the onion until soft and just golden."
+      },
+      {
+        "t": "Spice",
+        "d": "Stir in tomato paste and curry spice mix; cook 1–2 min until fragrant."
+      },
+      {
+        "t": "Veg",
+        "d": "Stir in the pumpkin and carrot to coat in the spices."
+      },
+      {
+        "t": "Simmer",
+        "d": "Add the cauliflower-coconut blend, stock and chicken; cover and simmer about 10 min, until the chicken is cooked and the veg tender."
+      },
+      {
+        "t": "Finish",
+        "d": "Stir in spinach, vinegar and soy sauce; simmer uncovered 1–2 min to wilt. Serve with rice."
+      }
+    ],
+    "tip": "The spice mix has no chilli. Soy sauce is salty, so use the smallest amount for her portion. Cut chicken small and mash the pumpkin into the rice.",
+    "store": "Fridge 3 days; freezes well.",
+    "swap": "Swap pumpkin for sweet potato, or serve over soft rice with plain yogurt.",
+    "src": "https://mykidslickthebowl.com/chicken-curry-kids/",
+    "site": "My Kids Lick the Bowl",
+    "video": {
+      "title": "Chicken Cauliflower Curry (recipe video)",
+      "href": "https://content.jwplatform.com/videos/dLv5KW9y.mp4",
+      "site": "My Kids Lick the Bowl video"
+    },
+    "extra": [
+      {
+        "title": "Curry spice mix for kids",
+        "href": "https://mykidslickthebowl.com/curry-spice-mix-kids/",
+        "site": "My Kids Lick the Bowl"
+      }
+    ]
+  },
+  {
+    "id": "soup",
+    "name": "Chicken and Stars Soup",
+    "cat": "Mains",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "20 min",
+    "mins": 30,
+    "serves": "4–6",
+    "why": "Tiny star pasta, sweet carrots and tender chicken in a warm, soothing broth.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 tbsp olive oil",
+      "2 cups diced carrots (fresh or frozen)",
+      "6 cups reduced-sodium vegetable broth (or chicken broth)",
+      "2 cups star pasta (stelline or pastina, or orzo)",
+      "1 cup shredded fully cooked chicken (rotisserie is great)",
+      "½ tsp salt",
+      "Parmesan, minced parsley, lemon juice (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Warm the oil",
+        "d": "In a medium pot over medium heat."
+      },
+      {
+        "t": "Carrots",
+        "d": "Add and stir to coat, then cover and cook 4 min."
+      },
+      {
+        "t": "Broth",
+        "d": "Add the broth, bring to a boil on high, then drop to a simmer."
+      },
+      {
+        "t": "Pasta",
+        "d": "Cook 5–6 min until tender; turn off the heat."
+      },
+      {
+        "t": "Chicken",
+        "d": "Stir in the shredded chicken."
+      },
+      {
+        "t": "Season",
+        "d": "Salt to taste and top with Parmesan, parsley or lemon. Add more broth for a brothier soup."
+      }
+    ],
+    "tip": "Use reduced-sodium broth and go easy on the salt for her bowl. Make sure carrots are fork-soft, shred the chicken fine, and serve warm, not hot.",
+    "store": "Fridge 3 days; the pasta soaks up broth, so add a splash when reheating.",
+    "swap": "Add peas or diced zucchini in the last few minutes.",
+    "src": "https://www.yummytoddlerfood.com/chicken-and-stars-soup/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Chicken and Stars Soup (video)",
+      "href": "https://www.youtube.com/watch?v=Qndha-oemuY",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "pasta",
+    "name": "Creamy Chicken Pasta",
+    "cat": "Mains",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "20 min",
+    "mins": 30,
+    "serves": "8",
+    "why": "Silky cheddar sauce with cauliflower blended in, so the veg is invisible.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 small head cauliflower, stem discarded, chopped small (about 4 cups florets)",
+      "⅔ cup milk, warmed slightly",
+      "1 cup shredded cheddar",
+      "2 tbsp butter",
+      "¼ tsp salt (optional)",
+      "¼ tsp garlic powder",
+      "1 lb pasta (elbow or other mini shape)",
+      "2 cups fully cooked diced or shredded chicken"
+    ],
+    "steps": [
+      {
+        "t": "Cook the cauliflower",
+        "d": "In a large pot of boiling water 8–10 min, until soft when poked."
+      },
+      {
+        "t": "Blend the sauce",
+        "d": "Lift the cauliflower into a blender with milk, cheese, butter, salt and garlic powder; blend smooth."
+      },
+      {
+        "t": "Cook the pasta",
+        "d": "In the same water per the package; drain and return to the pot with the chicken."
+      },
+      {
+        "t": "Sauce it",
+        "d": "Stir in as much sauce as you like to coat everything. Serve warm."
+      }
+    ],
+    "tip": "Skip the optional salt, as the cheese is salty already. Use small pasta shapes and finely dice or shred the chicken.",
+    "store": "Fridge 3 days; add a splash of milk when reheating. Freezes in portions.",
+    "swap": "Serve the chicken on the side if she prefers foods separate.",
+    "src": "https://www.yummytoddlerfood.com/creamy-chicken-pasta/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Creamy Chicken Pasta (video)",
+      "href": "https://www.youtube.com/watch?v=sKv1J41C2D0",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "pesto",
+    "name": "One-Pot Pesto Chicken and Rice",
+    "cat": "Mains",
+    "cuisine": "Italian",
+    "prep": "5 min",
+    "cook": "16 min",
+    "mins": 21,
+    "serves": "4",
+    "why": "Everything cooks in one skillet: juicy chicken, veg-flecked rice and a dollop of pesto.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 tbsp butter",
+      "1 tbsp olive oil",
+      "2 cups cauliflower rice (or finely diced or shredded onion, bell pepper, carrots and/or cauliflower rice)",
+      "¼ tsp salt",
+      "1 lb chicken thighs or tenders (about 5–6)",
+      "2 cups instant brown rice",
+      "2½ cups reduced-sodium chicken stock",
+      "2–3 tbsp pesto",
+      "Parmesan (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Veg",
+        "d": "Warm butter and oil in a large skillet on medium; add the vegetables and salt and cook 2 min, stirring."
+      },
+      {
+        "t": "Sear the chicken",
+        "d": "Spread in a layer, cook 2 min, flip, and cook 2 min more."
+      },
+      {
+        "t": "Rice and stock",
+        "d": "Add the rice and stock, bring to a boil, then a low simmer; cover and cook 12–15 min until the liquid is absorbed."
+      },
+      {
+        "t": "Stand",
+        "d": "Off the heat, covered, 5–10 min."
+      },
+      {
+        "t": "Pesto",
+        "d": "Top each piece of chicken with a dollop of pesto, and Parmesan if you like."
+      }
+    ],
+    "tip": "Pull the chicken into small shreds for her, and stir in the pesto sparingly (it is salty). Check no whole pine nuts are in a chunky pesto.",
+    "store": "Fridge up to 3 days (per the source); warm to serve.",
+    "swap": "Use a mix of shredded carrot and zucchini as the veg.",
+    "src": "https://www.yummytoddlerfood.com/one-pan-pesto-chicken-and-brown-rice-family-dinner/",
+    "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "tacos",
+    "name": "Ground Chicken Taco Meat",
+    "cat": "Mains",
+    "cuisine": "Mexican-inspired",
+    "prep": "10 min",
+    "cook": "15 min",
+    "mins": 25,
+    "serves": "6",
+    "why": "Soft, mild, veggie-packed mince she can scoop with a spoon or roll in a warm tortilla.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 bell pepper, minced",
+      "1 small onion, minced",
+      "2 cloves garlic",
+      "1 lb ground chicken",
+      "2 tbsp tomato paste",
+      "1 tbsp cumin",
+      "1 tsp oregano",
+      "½ tsp salt",
+      "Oil or butter, for the pan",
+      "Warm tortillas and toppings, to serve"
+    ],
+    "steps": [
+      {
+        "t": "Mince the veg",
+        "d": "Chop finely, or grind briefly in a food processor."
+      },
+      {
+        "t": "Soften",
+        "d": "Warm the oil or butter on medium; cook the pepper mixture 6 min, stirring now and then."
+      },
+      {
+        "t": "Add the chicken",
+        "d": "Add chicken, tomato paste and spices; break up and cook 8–10 min until browned and cooked through and the veg is totally soft."
+      },
+      {
+        "t": "Serve",
+        "d": "In or with warm tortillas and toppings, in burritos, or over rice."
+      }
+    ],
+    "tip": "Use soft tortillas cut into strips, never hard shells. Add the salt to the adults’ portion only, and skip spicy toppings. Mash any larger chunks of chicken.",
+    "store": "Fridge 3 days; freezes well flat in a bag.",
+    "swap": "Stir into cooked rice, or fold into a cheese quesadilla.",
+    "src": "https://www.yummytoddlerfood.com/ground-chicken-tacos/",
+    "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "riceballs",
+    "name": "Chicken Rice Balls",
+    "cat": "Snacks",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "1 min",
+    "mins": 11,
+    "serves": "3 (about 10 balls)",
+    "why": "Rice that finally stays on the spoon: little squeezable balls with chicken and veg.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 cup fully cooked rice (any type)",
+      "¼ cup softened shredded carrots",
+      "¼ cup shredded cooked chicken",
+      "¼ cup avocado (or shredded cheddar)",
+      "Italian flavour: ½ tsp each dried oregano and garlic powder; dip in warm marinara",
+      "Mexican flavour: ½ tsp each ground cumin, dried oregano and chili powder; dip in sour cream, salsa or guac",
+      "Asian flavour: ½ tsp each toasted sesame oil and reduced-sodium soy sauce, ¼ tsp ground ginger; teriyaki and sesame seeds to top"
+    ],
+    "steps": [
+      {
+        "t": "Warm the rice",
+        "d": "In a heat-safe bowl for 30–60 sec, until warmed through."
+      },
+      {
+        "t": "Mix",
+        "d": "Add the other ingredients and one flavour set if you like; mix with a fork, lightly mashing the avocado or cheese."
+      },
+      {
+        "t": "Shape",
+        "d": "Scoop with a mini ice cream scoop or 1-tbsp measure and squeeze in your palm so they hold."
+      },
+      {
+        "t": "Serve",
+        "d": "Top with sesame seeds if you like, with dips on the side."
+      }
+    ],
+    "tip": "Skip the chili powder for her, and use the soy and teriyaki flavours sparingly (salt). Soften the carrots and shred the chicken fine.",
+    "store": "Fridge 2 days; best fresh.",
+    "swap": "Try the Italian flavour first, with marinara to dip.",
+    "src": "https://www.yummytoddlerfood.com/chicken-rice-balls/",
+    "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "patties",
+    "name": "Veggie Chicken Patties",
+    "cat": "Snacks",
+    "cuisine": "New Zealand",
+    "prep": "15 min",
+    "cook": "20 min",
+    "mins": 35,
+    "serves": "10 patties",
+    "why": "Golden mini patties with carrot, zucchini and cheddar, made for little hands.",
+    "photo": "My Kids Lick the Bowl",
+    "ing": [
+      "450 g chicken mince (1 lb)",
+      "1 medium carrot, grated",
+      "1 small zucchini, grated and squeezed dry",
+      "½ cup grated cheddar",
+      "¼ cup breadcrumbs",
+      "1 large egg",
+      "2 cloves garlic, minced",
+      "2 tbsp fresh parsley (1 tsp if dried)",
+      "½ tsp salt",
+      "Ground black pepper, to taste",
+      "2 tbsp olive oil"
+    ],
+    "steps": [
+      {
+        "t": "Grate",
+        "d": "Grate the carrot and zucchini; wring the zucchini in a clean towel to remove moisture."
+      },
+      {
+        "t": "Mix",
+        "d": "Combine chicken, carrot, zucchini, cheese, breadcrumbs, egg, garlic, parsley, salt and pepper."
+      },
+      {
+        "t": "Shape",
+        "d": "With damp hands, form small patties about 2 inches wide and ½ inch thick."
+      },
+      {
+        "t": "Pan-fry",
+        "d": "Heat the oil on medium; cook in batches 4–5 min a side until golden and cooked through."
+      },
+      {
+        "t": "Drain and serve",
+        "d": "On paper towel, then warm with a dip or alongside vegetables."
+      }
+    ],
+    "tip": "Cut each patty into strips or quarters and check the centre is cooked through. Skip the black pepper for her.",
+    "store": "Fridge 3 days; freezer-friendly per the source.",
+    "swap": "Tuck into a small soft bun as a mini burger.",
+    "src": "https://mykidslickthebowl.com/chicken-rissoles/",
+    "site": "My Kids Lick the Bowl",
+    "video": {
+      "title": "Chicken Patties (recipe video)",
+      "href": "https://content.jwplatform.com/videos/kJJFZiB2.mp4",
+      "site": "My Kids Lick the Bowl video"
+    }
+  },
+  {
+    "id": "tots",
+    "name": "Zucchini Tots",
+    "cat": "Snacks",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "16 min",
+    "mins": 26,
+    "serves": "4–6",
+    "why": "Cheesy, golden little tots that make zucchini disappear.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "1 medium zucchini",
+      "1 large egg",
+      "½ cup plain breadcrumbs",
+      "¼ cup all-purpose flour",
+      "¼ cup shredded cheddar",
+      "1 tsp Italian seasoning",
+      "¼ tsp salt"
+    ],
+    "steps": [
+      {
+        "t": "Heat the oven",
+        "d": "400°F; line a sheet with parchment."
+      },
+      {
+        "t": "Grate and squeeze",
+        "d": "Grate into a towel and wring out as much liquid as you can."
+      },
+      {
+        "t": "Mix",
+        "d": "1 cup of the dry zucchini with everything else."
+      },
+      {
+        "t": "Shape",
+        "d": "Press tablespoon portions into tot shapes."
+      },
+      {
+        "t": "Bake",
+        "d": "16–18 min, until golden and firm (or air-fry 10 min at 400°F)."
+      }
+    ],
+    "tip": "Halve each tot lengthwise for her. They’re soft inside, a good self-feeding food.",
+    "store": "Fridge 3–4 days; freeze and reheat in the oven.",
+    "swap": "Half zucchini, half grated carrot.",
+    "src": "https://www.yummytoddlerfood.com/favorite-zucchini-tots/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Favorite Zucchini Tots (video)",
+      "href": "https://www.youtube.com/watch?v=wIxIEs5ZoPs",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "fritters",
+    "name": "Broccoli Fritters",
+    "cat": "Snacks",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "6 min",
+    "mins": 16,
+    "serves": "4",
+    "why": "Soft, cheesy patties that turn a whole head of broccoli into finger food.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "3 cups broccoli florets (about 1 head)",
+      "2 eggs",
+      "½ cup shredded mozzarella",
+      "¼ cup breadcrumbs (or flour)",
+      "1 tsp cumin",
+      "½ tsp dried oregano",
+      "¼ tsp salt",
+      "2 tbsp olive oil"
+    ],
+    "steps": [
+      {
+        "t": "Soften",
+        "d": "Cover the broccoli with boiling water 5 min; drain and pat dry."
+      },
+      {
+        "t": "Blitz",
+        "d": "Process with everything but the oil into a batter."
+      },
+      {
+        "t": "Fry",
+        "d": "Oil a skillet on medium; ¼ cup batter each (2 tbsp for small), pressed flat, 2–3 min a side."
+      },
+      {
+        "t": "Serve",
+        "d": "Warm with dips."
+      }
+    ],
+    "tip": "Make the small 2-tbsp size and cut into strips. A plain yogurt dip works well.",
+    "store": "Fridge 3 days; freeze with parchment between.",
+    "swap": "Use cauliflower or half spinach.",
+    "src": "https://www.yummytoddlerfood.com/broccoli-fritters/",
+    "site": "Yummy Toddler Food",
+    "video": {
+      "title": "Quick Broccoli Fritters (video)",
+      "href": "https://www.youtube.com/watch?v=r6AFtKfCw68",
+      "site": "YouTube · Yummy Toddler Food"
+    }
+  },
+  {
+    "id": "tikki",
+    "name": "Sweet Potato Oats Tikki",
+    "cat": "Snacks",
+    "cuisine": "Indian",
+    "prep": "10 min",
+    "cook": "50 min",
+    "mins": 60,
+    "serves": "9 tikkis",
+    "why": "Crisp outside, soft and sweet inside, with gentle Indian spices.",
+    "photo": "Cook with Manali",
+    "ing": [
+      "2 large sweet potatoes (about 625 g)",
+      "1 cup rolled oats (100 g)",
+      "1–2 green chilies, chopped",
+      "1 tsp chopped ginger",
+      "3 tbsp chopped cilantro",
+      "½ tsp coriander powder",
+      "½ tsp cumin powder",
+      "½ tsp garam masala",
+      "½ tsp amchur",
+      "1 tsp salt",
+      "1 cup panko",
+      "4 tbsp oil, for frying"
+    ],
+    "steps": [
+      {
+        "t": "Roast",
+        "d": "Oil and prick the sweet potatoes; roast at 425°F about 40 min, until a knife slides in (or boil)."
+      },
+      {
+        "t": "Mash",
+        "d": "Peel and mash smooth."
+      },
+      {
+        "t": "Pulse the oats",
+        "d": "A few pulses only, so they keep some texture."
+      },
+      {
+        "t": "Mix",
+        "d": "Oats, chili, ginger, cilantro, spices and salt into the mash, then the panko."
+      },
+      {
+        "t": "Shape",
+        "d": "Lemon-size portions (about 77 g), pressed into patties."
+      },
+      {
+        "t": "Pan-fry",
+        "d": "In hot oil on medium, about 4 min a side, until golden."
+      }
+    ],
+    "tip": "Skip the green chilies and halve the salt. Shape a few smaller, thinner tikkis for her and cut into wedges.",
+    "store": "Fridge 3 days; freeze shaped, uncooked, then pan-fry.",
+    "swap": "Add mashed peas or crumbled paneer.",
+    "src": "https://www.cookwithmanali.com/sweet-potato-oats-tikki/",
+    "site": "Cook with Manali",
+    "video": {
+      "title": "Sweet Potato Oats Tikki (video)",
+      "href": "https://www.youtube.com/watch?v=gPk5xymyQ5M",
+      "site": "YouTube · Cook With Manali"
+    }
+  },
+  {
+    "id": "ragimuffins",
+    "name": "Ragi Banana Muffins",
+    "cat": "Treats",
+    "cuisine": "Indian",
+    "prep": "15 min",
+    "cook": "18 min",
+    "mins": 33,
+    "serves": "11 muffins",
+    "why": "Chocolatey-brown, soft and banana-sweet, made with ragi and atta.",
+    "photo": "Cook with Manali",
+    "ing": [
+      "¾ cup atta (97 g)",
+      "¾ cup ragi flour (105 g)",
+      "1½ tsp baking powder",
+      "¼ tsp salt",
+      "1 cup mashed banana (228 g, 2 large)",
+      "1 tsp vanilla extract",
+      "¼ cup oil (60 ml)",
+      "½ cup jaggery powder (70 g)",
+      "½ cup milk (120 ml)",
+      "½ cup chocolate chunks"
+    ],
+    "steps": [
+      {
+        "t": "Prep",
+        "d": "Line a muffin tray; oven to 375°F. Sift atta, ragi, baking powder and salt twice."
+      },
+      {
+        "t": "Wet mix",
+        "d": "Whisk banana, oil, vanilla and jaggery until the jaggery dissolves."
+      },
+      {
+        "t": "Combine",
+        "d": "Half the dry, then the milk, then the rest; mix until just combined."
+      },
+      {
+        "t": "Fill",
+        "d": "Fold in the chocolate; fill liners two-thirds full."
+      },
+      {
+        "t": "Bake",
+        "d": "18–20 min, until a toothpick comes out clean. Cool on a rack."
+      }
+    ],
+    "tip": "Jaggery is still sugar, so keep these a treat. Use mini chocolate chips rather than chunks, and never add whole walnuts for her.",
+    "store": "Room temp 2 days, fridge 5; freezes well.",
+    "swap": "Swap chocolate for chopped soft dates.",
+    "src": "https://www.cookwithmanali.com/ragi-banana-muffins/",
+    "site": "Cook with Manali"
+  },
+  {
+    "id": "bark",
+    "name": "Frozen Yogurt Bark",
+    "cat": "Treats",
+    "cuisine": "New Zealand",
+    "prep": "5 min",
+    "cook": "3 h freeze",
+    "mins": 5,
+    "serves": "6",
+    "why": "Cold, creamy and studded with berries, like ice cream she can hold.",
+    "photo": "My Kids Lick the Bowl",
+    "ing": [
+      "2 cups Greek yogurt",
+      "1 tsp vanilla extract",
+      "¼ cup honey",
+      "Handful of strawberries",
+      "Handful of raspberries",
+      "2 tbsp white chocolate drops",
+      "1 tbsp mint leaves"
+    ],
+    "steps": [
+      {
+        "t": "Line a tray",
+        "d": "A rimmed baking sheet, lined."
+      },
+      {
+        "t": "Sweeten",
+        "d": "Stir yogurt, vanilla and honey together."
+      },
+      {
+        "t": "Spread",
+        "d": "Pour into the tray in an even layer."
+      },
+      {
+        "t": "Top",
+        "d": "Scatter berries, chocolate and mint."
+      },
+      {
+        "t": "Freeze and snap",
+        "d": "Freeze until firm, then snap or cut (a pizza cutter works)."
+      }
+    ],
+    "tip": "Honey is fine after 12 months. Slice strawberries thin, and serve small pieces while she’s seated.",
+    "store": "Freezer, in a bag, up to 2 months.",
+    "swap": "Mango and blueberry, or swirl in a little mashed banana.",
+    "src": "https://mykidslickthebowl.com/yogurt-bark/",
+    "site": "My Kids Lick the Bowl",
+    "video": {
+      "title": "Frozen Yogurt Bark (recipe video)",
+      "href": "https://content.jwplatform.com/videos/BR4NP4Gy.mp4",
+      "site": "My Kids Lick the Bowl video"
+    }
+  },
+  {
+    "id": "popsicles",
+    "name": "Peach Popsicles",
+    "cat": "Treats",
+    "cuisine": "American",
+    "prep": "5 min",
+    "cook": "4 h freeze",
+    "mins": 5,
+    "serves": "8",
+    "why": "Three ingredients, pure fruit, and soothing on teething gums.",
+    "photo": "Yummy Toddler Food",
+    "ing": [
+      "4 cups sliced peaches, fresh or thawed",
+      "2 tbsp apple juice (or coconut milk solids or whole-milk yogurt)",
+      "2 tsp honey or maple syrup (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Blend",
+        "d": "Everything until very smooth; taste and adjust."
+      },
+      {
+        "t": "Fill",
+        "d": "Pour into ice pop sleeves or molds."
+      },
+      {
+        "t": "Freeze",
+        "d": "At least 4 h or overnight."
+      }
+    ],
+    "tip": "Use yogurt instead of juice for a creamier pop, and serve seated.",
+    "store": "Freezer up to 2 months.",
+    "swap": "Mango and banana, or strawberry with yogurt.",
+    "src": "https://www.yummytoddlerfood.com/peach-popsicles/",
+    "site": "Yummy Toddler Food"
+  }
+];
+
+export function getRecipe(id: string): Recipe | undefined {
+  return RECIPES.find((recipe) => recipe.id === id);
+}

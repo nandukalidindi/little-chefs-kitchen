@@ -1,0 +1,97 @@
+import { existsSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { RECIPES } from "../data/recipes";
+import { SUGGESTED_WEEK, UP_NEXT, WEEK_ROTATION } from "../data/week";
+import { PHOTOS } from "../generated/photos";
+import { filterRecipes, isChicken } from "./filters";
+import { buildGrocery } from "./grocery";
+import { pickSurprise } from "./surprise";
+import { freshStore, parseBackup } from "./storage";
+import { DAY_IDS, SLOT_IDS } from "../types";
+
+const ORIGINAL = [
+  "pancakes", "oatcups", "eggmuffins", "ragidosa", "upma", "chilla", "khichdi", "palak", "curdrice",
+  "meatballs", "salmon", "quinoa", "risotto", "nuggets", "butter", "curry", "soup", "pasta", "pesto",
+  "tacos", "riceballs", "patties", "tots", "fritters", "tikki", "ragimuffins", "bark", "popsicles",
+];
+
+describe("the book", () => {
+  it("keeps the original 28 recipes, links, and photos", () => {
+    expect(new Set(RECIPES.map((recipe) => recipe.id)).size).toBe(RECIPES.length);
+    for (const id of ORIGINAL) {
+      const recipe = RECIPES.find((item) => item.id === id);
+      expect(recipe, id).toBeTruthy();
+      expect(recipe?.src.startsWith("https://")).toBe(true);
+      expect(recipe?.ing.length).toBeGreaterThan(0);
+      expect(recipe?.steps.length).toBeGreaterThan(0);
+      expect(recipe?.tip.length).toBeGreaterThan(0);
+      expect(existsSync(`photos/${id}.jpg`) || existsSync(`photos/${id}.png`) || existsSync(`photos/${id}.webp`)).toBe(true);
+      expect(PHOTOS[id]?.src).toContain(`/img/${id}-`);
+    }
+    expect(RECIPES.find((recipe) => recipe.id === "pancakes")?.ing[0]).toBe("2 cups lightly packed baby spinach");
+    expect(RECIPES.find((recipe) => recipe.id === "pancakes")?.src).toBe("https://www.yummytoddlerfood.com/banana-spinach-pancakes/");
+    expect(RECIPES.find((recipe) => recipe.id === "khichdi")?.video?.href).toBe("https://www.youtube.com/watch?v=P4i9jKiJZTk");
+    expect(RECIPES.find((recipe) => recipe.id === "eggmuffins")?.video?.href).toBe("https://content.jwplatform.com/videos/ga5HAkeE.mp4");
+    expect(RECIPES.find((recipe) => recipe.id === "curry")?.extra?.[0]?.href).toBe("https://mykidslickthebowl.com/curry-spice-mix-kids/");
+  });
+
+  it("filters like the original page", () => {
+    expect(isChicken(RECIPES.find((recipe) => recipe.id === "nuggets")!)).toBe(true);
+    expect(isChicken(RECIPES.find((recipe) => recipe.id === "meatballs")!)).toBe(false);
+    const quick = filterRecipes(RECIPES, { q: "", cat: "All", cuisine: "All", quick: true, chicken: false });
+    expect(quick.some((recipe) => recipe.id === "salmon")).toBe(true);
+    expect(quick.some((recipe) => recipe.id === "tikki")).toBe(false);
+    const paneer = filterRecipes(RECIPES, { q: "paneer", cat: "All", cuisine: "All", quick: false, chicken: false });
+    expect(paneer.map((recipe) => recipe.id)).toContain("palak");
+    const indian = filterRecipes(RECIPES, { q: "", cat: "All", cuisine: "Indian", quick: false, chicken: false });
+    expect(indian.every((recipe) => recipe.cuisine === "Indian")).toBe(true);
+  });
+
+  it("seeds the week from the written rotation and builds one grocery list", () => {
+    expect(WEEK_ROTATION).toHaveLength(7);
+    expect(WEEK_ROTATION[6]?.detail).toBe("Next week: Pesto Chicken and Rice, Moong Dal Khichdi, Salmon Bites");
+    for (const day of DAY_IDS) {
+      for (const slot of SLOT_IDS) {
+        const id = SUGGESTED_WEEK[day][slot];
+        if (id) expect(RECIPES.some((recipe) => recipe.id === id)).toBe(true);
+      }
+    }
+    for (const id of UP_NEXT) expect(RECIPES.some((recipe) => recipe.id === id)).toBe(true);
+
+    const planner = freshStore().planner;
+    const list = buildGrocery(planner);
+    const oats = list.find((item) => item.text.startsWith("½ cup rolled oats"));
+    expect(oats?.meals.map((meal) => meal.day).sort()).toEqual(["sat", "thu"]);
+    expect(list.find((item) => item.text === "2 cups lightly packed baby spinach")?.text).toBe("2 cups lightly packed baby spinach");
+  });
+
+  it("does not repeat the recipe you just landed on", () => {
+    const a = RECIPES[0]!;
+    const b = RECIPES[1]!;
+    expect(pickSurprise([a, b], a.id, () => 0).id).toBe(b.id);
+    expect(pickSurprise([a], a.id, () => 0).id).toBe(a.id);
+    expect(pickSurprise([], null, () => 0).id).toBe(RECIPES[0]?.id);
+  });
+
+  it("imports a backup and rejects a random file", () => {
+    const store = freshStore();
+    store.recipes.pancakes = { favorite: true, rating: "loved", notes: "extra banana", made: [{ at: "2026-12-10T12:00:00.000Z" }] };
+    store.planner.sun.snack = null;
+    const parsed = parseBackup({
+      app: "little-chefs-kitchen",
+      version: 1,
+      recipes: store.recipes,
+      planner: store.planner,
+      groceryChecked: store.groceryChecked,
+      lastSurprise: store.lastSurprise,
+    });
+    expect(parsed.ok).toBe(true);
+    if (parsed.ok) {
+      expect(parsed.store.recipes.pancakes?.notes).toBe("extra banana");
+      expect(parsed.store.planner.sun.snack).toBeNull();
+      expect(parsed.store.planner.mon.breakfast).toBe("ragidosa");
+    }
+    expect(parseBackup({ hello: "no" }).ok).toBe(false);
+    expect(parseBackup("nope").ok).toBe(false);
+  });
+});
