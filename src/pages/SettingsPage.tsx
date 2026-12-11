@@ -44,7 +44,7 @@ export function SettingsPage() {
       <header className="px-4 pt-safe">
         <p className="eyebrow">On this phone</p>
         <h1 className="display">
-          Keep her <em>notes</em>
+          A copy for <em>safekeeping</em>
         </h1>
         <p className="lede">
           Favorites, ratings, notes, made-it history, the week, and grocery checks live in this browser. Nothing is sent anywhere. Export a

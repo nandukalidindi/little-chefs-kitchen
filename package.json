@@ -18,8 +18,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@fontsource-variable/fraunces": "^5.2.8",
-    "@fontsource-variable/outfit": "^5.2.8",
+    "@fontsource-variable/fredoka": "^5.3.1",
+    "@fontsource-variable/nunito": "^5.3.1",
     "lucide-react": "^0.561.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",

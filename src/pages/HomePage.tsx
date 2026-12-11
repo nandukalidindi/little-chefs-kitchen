@@ -1,6 +1,7 @@
 import { ChevronDown, Search, X } from "lucide-react";
 import { useEffect, useMemo } from "react";
 import { Link } from "react-router-dom";
+import { Mascot } from "../components/Mascot";
 import { RecipeCard } from "../components/RecipeCard";
 import { DishPhoto } from "../components/DishPhoto";
 import { RECIPES, getRecipe } from "../data/recipes";
@@ -12,6 +13,13 @@ import { useKitchen } from "../state/Kitchen";
 import type { SlotId } from "../types";
 
 const FOCUS_ORDER: SlotId[] = ["meal", "breakfast", "snack"];
+
+const CAT_EMOJI: Record<string, string> = {
+  Breakfast: "🌅",
+  Mains: "🥣",
+  Snacks: "🍓",
+  Treats: "🍪",
+};
 
 export function HomePage() {
   const { filters, setFilters, reset } = useFilters();
@@ -32,13 +40,18 @@ export function HomePage() {
   return (
     <div className="page">
       <header className="px-4 pt-safe">
-        <p className="eyebrow">Little Chef · 17 months</p>
-        <h1 className="display">
-          What's on
-          <br />
-          <em>her plate?</em>
-        </h1>
-        <p className="lede">Twenty-eight meals she can hold, scoop, or tear.</p>
+        <div className="hero-row">
+          <div>
+            <p className="eyebrow">Hi, chef</p>
+            <h1 className="display">
+              What's for
+              <br />
+              <em>her today?</em>
+            </h1>
+          </div>
+          <Mascot />
+        </div>
+        <p className="lede">Soft meals she can hold. Take your time.</p>
       </header>
 
       {focus && focusSlot ? (
@@ -61,7 +74,7 @@ export function HomePage() {
         <input
           value={filters.q}
           onChange={(event) => setFilters({ q: event.target.value })}
-          placeholder="Search a dish or ingredient"
+          placeholder="A dish, or what's in the fridge"
           aria-label="Search a dish or ingredient"
           enterKeyHint="search"
         />
@@ -74,6 +87,9 @@ export function HomePage() {
 
       <div className="scroller" role="toolbar" aria-label="Category">
         <button type="button" className="chip" aria-pressed={filters.cat === "All"} onClick={() => setFilters({ cat: "All" })}>
+          <span className="cat-emoji" aria-hidden>
+            ✨
+          </span>
           All {RECIPES.length}
         </button>
         {categories.map((cat) => (
@@ -84,9 +100,18 @@ export function HomePage() {
             aria-pressed={filters.cat === cat}
             onClick={() => setFilters({ cat: cat })}
           >
+            <span className="cat-emoji" aria-hidden>
+              {CAT_EMOJI[cat] ?? "🍽️"}
+            </span>
             {cat} {RECIPES.filter((recipe) => recipe.cat === cat).length}
           </button>
         ))}
+        <button type="button" className="chip" aria-pressed={filters.quick} onClick={() => setFilters({ quick: !filters.quick })}>
+          30 min or less
+        </button>
+        <button type="button" className="chip" aria-pressed={filters.chicken} onClick={() => setFilters({ chicken: !filters.chicken })}>
+          Chicken only
+        </button>
       </div>
 
       <div className="wrap-row">
@@ -102,12 +127,6 @@ export function HomePage() {
           </select>
           <ChevronDown size={16} aria-hidden />
         </label>
-        <button type="button" className="chip" aria-pressed={filters.quick} onClick={() => setFilters({ quick: !filters.quick })}>
-          30 min or less
-        </button>
-        <button type="button" className="chip" aria-pressed={filters.chicken} onClick={() => setFilters({ chicken: !filters.chicken })}>
-          Chicken only
-        </button>
       </div>
 
       <p className="meta" style={{ padding: "0.8rem 1rem 0" }}>
@@ -124,9 +143,9 @@ export function HomePage() {
       ) : (
         <div className="empty">
           <h2 className="display" style={{ fontSize: "1.8rem" }}>
-            Nothing matches.
+            Hmm, nothing fits.
           </h2>
-          <p>Try another ingredient, or clear the filters.</p>
+          <p>Try another ingredient, or clear the filters. No rush.</p>
           <button type="button" className="btn btn-primary" style={{ marginTop: "0.8rem" }} onClick={reset}>
             Show all recipes
           </button>

@@ -35,7 +35,7 @@ export function TabBar() {
               navigate(tab.to);
             }}
           >
-            <Icon size={20} strokeWidth={active ? 2.4 : 1.8} aria-hidden />
+            <Icon size={22} strokeWidth={active ? 2.4 : 1.8} aria-hidden />
             {tab.label}
           </a>
         );

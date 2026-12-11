@@ -7,6 +7,7 @@ import { VideoEmbed } from "../components/VideoEmbed";
 import { getRecipe, RECIPES } from "../data/recipes";
 import { filterRecipes } from "../lib/filters";
 import { formatFactor, scaleIngredient } from "../lib/scale";
+import { tap } from "../lib/haptic";
 import { pickSurprise } from "../lib/surprise";
 import { useFilters } from "../state/Filters";
 import { useKitchen } from "../state/Kitchen";
@@ -61,6 +62,7 @@ export function RecipePage() {
     const pool = filterRecipes(RECIPES, filters);
     const next = pickSurprise(pool, recipe?.id ?? kitchen.store.lastSurprise);
     kitchen.setLastSurprise(next.id);
+    tap([12, 30, 12]);
     navigate(`/recipe/${next.id}`, { replace: true, state: location.state });
   }
 
@@ -78,7 +80,10 @@ export function RecipePage() {
             className="icon-btn"
             aria-pressed={saved.favorite}
             aria-label={saved.favorite ? "Remove from favorites" : "Save to favorites"}
-            onClick={() => kitchen.toggleFavorite(recipe.id)}
+            onClick={() => {
+              tap(saved.favorite ? 8 : [10, 30, 12]);
+              kitchen.toggleFavorite(recipe.id);
+            }}
           >
             <Heart fill={saved.favorite ? "currentColor" : "none"} />
           </button>
@@ -187,7 +192,7 @@ export function RecipePage() {
         ))}
 
         <section>
-          <h2>Her review</h2>
+          <h2>Little one approved?</h2>
           <div style={{ height: "0.55rem" }} />
           <RatingBar value={saved.rating} onChange={(rating) => kitchen.setRating(recipe.id, rating)} />
         </section>
@@ -198,7 +203,7 @@ export function RecipePage() {
             className="btn btn-ghost btn-block"
             onClick={() => setMadeAt(kitchen.markMade(recipe.id))}
           >
-            We made this{saved.made.length ? ` · ${saved.made.length} saved` : ""}
+            We made this{saved.made.length ? ` · ${saved.made.length} times` : ""}
           </button>
           {madeAt ? (
             <button
@@ -221,7 +226,7 @@ export function RecipePage() {
             className="notes"
             style={{ marginTop: "0.45rem" }}
             value={saved.notes}
-            placeholder="What she actually ate, what you'd change…"
+            placeholder="A note for next time. What she actually ate, what you'd change…"
             aria-label={`Notes for ${recipe.name}`}
             onChange={(event) => kitchen.setNotes(recipe.id, event.target.value)}
           />
@@ -236,10 +241,10 @@ export function RecipePage() {
       <div className="action-bar">
         <button type="button" className="btn btn-ghost" onClick={shuffle}>
           <Shuffle size={18} aria-hidden />
-          Shuffle
+          Another idea
         </button>
         <Link to={`/recipe/${recipe.id}/cook`} className="btn btn-primary">
-          Cook mode
+          Let's cook
         </Link>
       </div>
     </div>

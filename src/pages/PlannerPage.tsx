@@ -59,11 +59,11 @@ export function PlannerPage() {
   return (
     <div className="page">
       <header className="px-4 pt-safe">
-        <p className="eyebrow">A week of rotation</p>
+        <p className="eyebrow">A gentle week</p>
         <h1 className="display">
           Plan her <em>week</em>
         </h1>
-        <p className="lede">Breakfast, lunch or dinner, and a snack. Tap a meal to change it.</p>
+        <p className="lede">Breakfast, lunch or dinner, and a snack. Tap a meal if you want to swap it.</p>
       </header>
 
       <div className="days" role="tablist" aria-label="Days">

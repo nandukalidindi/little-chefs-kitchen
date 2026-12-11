@@ -1,7 +1,9 @@
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
+import { Confetti } from "../components/Confetti";
 import { getRecipe } from "../data/recipes";
+import { tap } from "../lib/haptic";
 import { formatClock, parseTimers } from "../lib/timers";
 
 type RunningTimer = {
@@ -52,6 +54,7 @@ export function CookPage() {
   const [timer, setTimer] = useState<RunningTimer | null>(null);
   const [now, setNow] = useState(() => Date.now());
   const [drag, setDrag] = useState(0);
+  const [celebrate, setCelebrate] = useState(false);
   const startX = useRef<number | null>(null);
 
   useEffect(() => {
@@ -112,8 +115,21 @@ export function CookPage() {
   const atEnd = index === recipe.steps.length - 1;
 
   function go(next: number) {
-    setIndex(Math.max(0, Math.min(recipe!.steps.length - 1, next)));
+    const clamped = Math.max(0, Math.min(recipe!.steps.length - 1, next));
+    if (clamped !== index) tap(10);
+    setIndex(clamped);
     setDrag(0);
+  }
+
+  function finish() {
+    tap([16, 40, 20, 40, 28]);
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) {
+      navigate(`/recipe/${recipe!.id}`);
+      return;
+    }
+    setCelebrate(true);
+    window.setTimeout(() => navigate(`/recipe/${recipe!.id}`), 900);
   }
 
   function startTimer(label: string, seconds: number) {
@@ -123,6 +139,7 @@ export function CookPage() {
 
   return (
     <div className="cook">
+      <Confetti show={celebrate} />
       <div className="cook-inner">
         <div className="cook-bar">
           <button type="button" className="icon-btn" style={{ color: "var(--ink)", background: "var(--glass)" }} aria-label="Close cook mode" onClick={() => navigate(`/recipe/${recipe.id}`)}>
@@ -134,7 +151,7 @@ export function CookPage() {
             </span>
             <strong className="clamp-2">{recipe.name}</strong>
           </p>
-          <span className="awake">{awake ? "Awake" : "May sleep"}</span>
+          <span className="awake">{awake ? "Stays on" : "May dim"}</span>
         </div>
         <div className="cook-progress" aria-hidden>
           <span style={{ width: `${((index + 1) / recipe.steps.length) * 100}%` }} />
@@ -169,14 +186,14 @@ export function CookPage() {
             style={{ transform: `translateX(${Math.max(-72, Math.min(72, drag))}px)`, transition: drag ? "none" : "transform 0.2s ease" }}
             aria-live="polite"
           >
-            <p className="kicker">{index === 0 ? "Swipe for the next step" : recipe.cat}</p>
+            <p className="kicker">{index === 0 ? "One step at a time" : "Swipe when you're ready"}</p>
             <h1>{step?.t}</h1>
             <p className="body">{step?.d}</p>
             {timers.length > 0 ? (
               <div className="timer-row">
                 {timers.map((item) => (
                   <button key={item.label} type="button" className="btn btn-ghost" onClick={() => startTimer(item.label, item.seconds)}>
-                    Start {item.label}
+                    I'll time {item.label}
                   </button>
                 ))}
               </div>
@@ -188,7 +205,7 @@ export function CookPage() {
           <div className={timer.done ? "timer is-done" : "timer"} role="timer" aria-live="assertive">
             <div className="timer-top">
               <div>
-                <strong>{timer.done ? "Time's up" : formatClock(remaining)}</strong>
+                <strong>{timer.done ? "Timer's done" : formatClock(remaining)}</strong>
                 <span>{timer.label}</span>
               </div>
               <div className="timer-actions">
@@ -225,8 +242,8 @@ export function CookPage() {
             <ChevronLeft size={18} aria-hidden /> Previous
           </button>
           {atEnd ? (
-            <button type="button" className="btn btn-primary" onClick={() => navigate(`/recipe/${recipe.id}`)}>
-              Done
+            <button type="button" className="btn btn-primary" onClick={finish}>
+              Nice one, chef!
             </button>
           ) : (
             <button type="button" className="btn btn-primary" onClick={() => go(index + 1)}>

@@ -1,4 +1,5 @@
 import { Frown, Heart, Meh } from "lucide-react";
+import { tap } from "../lib/haptic";
 import type { Rating } from "../types";
 
 export const RATING_LABEL: Record<Rating, string> = {
@@ -22,7 +23,10 @@ export function RatingBar({ value, onChange }: { value: Rating | null; onChange:
           type="button"
           className="rate"
           aria-pressed={value === option.id}
-          onClick={() => onChange(option.id)}
+          onClick={() => {
+            tap(option.id === "loved" ? [12, 30, 14] : 10);
+            onChange(option.id);
+          }}
         >
           <option.Icon size={18} aria-hidden />
           {option.label}

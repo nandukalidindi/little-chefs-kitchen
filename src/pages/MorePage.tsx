@@ -41,11 +41,11 @@ export function MorePage() {
   return (
     <div className="page">
       <header className="px-4 pt-safe">
-        <p className="eyebrow">Favorites & more</p>
+        <p className="eyebrow">Just for you two</p>
         <h1 className="display">
-          Her little <em>record</em>
+          The good <em>stuff</em>
         </h1>
-        <p className="lede">Hearts, ratings, notes, and the meals you've already made. All of it stays on this phone.</p>
+        <p className="lede">Hearts, how it went, and the meals you've already cooked. It all stays on this phone.</p>
       </header>
 
       <section className="panel">

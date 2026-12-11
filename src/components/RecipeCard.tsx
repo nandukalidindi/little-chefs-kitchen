@@ -3,7 +3,15 @@ import { Link, useLocation } from "react-router-dom";
 import type { Recipe } from "../types";
 import { useKitchen } from "../state/Kitchen";
 import { DishPhoto } from "./DishPhoto";
+import { tap } from "../lib/haptic";
 import { RATING_LABEL } from "./RatingBar";
+
+const CAT_EMOJI: Record<string, string> = {
+  Breakfast: "🌅",
+  Mains: "🥣",
+  Snacks: "🍓",
+  Treats: "🍪",
+};
 
 export function RecipeCard({ recipe }: { recipe: Recipe }) {
   const { memory, toggleFavorite } = useKitchen();
@@ -18,6 +26,9 @@ export function RecipeCard({ recipe }: { recipe: Recipe }) {
         </div>
         <div className="card-body">
           <p className="kicker">
+            <span className="cat-emoji" aria-hidden>
+              {CAT_EMOJI[recipe.cat] ?? "🍽️"}
+            </span>
             {recipe.cat} · {recipe.cuisine}
           </p>
           <h2 className="clamp-2">{recipe.name}</h2>
@@ -38,7 +49,10 @@ export function RecipeCard({ recipe }: { recipe: Recipe }) {
         className={saved.favorite ? "heart is-on" : "heart"}
         aria-pressed={saved.favorite}
         aria-label={saved.favorite ? `Remove ${recipe.name} from favorites` : `Save ${recipe.name}`}
-        onClick={() => toggleFavorite(recipe.id)}
+        onClick={() => {
+          tap(saved.favorite ? 8 : [10, 30, 12]);
+          toggleFavorite(recipe.id);
+        }}
       >
         <Heart size={16} fill={saved.favorite ? "currentColor" : "none"} />
       </button>

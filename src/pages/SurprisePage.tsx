@@ -2,7 +2,9 @@ import { Sparkles } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { DishPhoto } from "../components/DishPhoto";
+import { Mascot } from "../components/Mascot";
 import { RECIPES } from "../data/recipes";
+import { tap } from "../lib/haptic";
 import { filterRecipes, filtersAreActive } from "../lib/filters";
 import { pickSurprise } from "../lib/surprise";
 import { useFilters } from "../state/Filters";
@@ -34,6 +36,7 @@ export function SurprisePage() {
     if (reduced) {
       setShown(winner);
       setPhase("done");
+      tap([12, 40, 16]);
       return;
     }
     const frames: Recipe[] = [];
@@ -45,7 +48,10 @@ export function SurprisePage() {
       elapsed += 36 + index * index * 3.1;
       const timeout = window.setTimeout(() => {
         setShown(recipe);
-        if (index === frames.length - 1) setPhase("done");
+        if (index === frames.length - 1) {
+          setPhase("done");
+          tap([12, 40, 16]);
+        }
       }, elapsed);
       timers.current.push(timeout);
     });
@@ -61,37 +67,38 @@ export function SurprisePage() {
   return (
     <div className="page">
       <header className="px-4 pt-safe" style={{ textAlign: "center" }}>
-        <p className="eyebrow">Can't decide?</p>
+        <p className="eyebrow">Need a nudge?</p>
         <h1 className="display">
-          Spin the <em>kitchen</em>
+          Let's <em>pick one</em>
         </h1>
         <p className="lede">{caption}</p>
       </header>
 
-      <div className={phase === "spin" ? "plate is-spinning" : phase === "done" ? "plate is-done" : "plate"} aria-hidden={phase === "spin"}>
-        <div className="plate-ring" />
-        <div className="plate-photo">
-          {shown ? (
-            <DishPhoto id={shown.id} alt="" sizes="240px" priority />
+      <div className={phase === "done" ? "machine is-done" : "machine"} aria-hidden={phase === "spin"}>
+        <div className="machine-window">
+          {phase === "spin" && shown ? (
+            <div className="reel is-rolling" key={shown.id + phase}>
+              <strong>{shown.name}</strong>
+            </div>
+          ) : shown ? (
+            <DishPhoto id={shown.id} alt="" sizes="320px" priority />
           ) : (
-            <strong>
-              <Sparkles style={{ margin: "0 auto 0.3rem" }} />
-              <br />
-              Spin
-            </strong>
+            <div className="machine-idle">
+              <Mascot />
+            </div>
           )}
         </div>
       </div>
 
-      <p className="display" style={{ fontSize: "1.85rem", textAlign: "center", padding: "0.2rem 1.2rem 0", minHeight: "4.6rem" }} aria-live="polite">
-        {phase === "spin" ? "Spinning…" : shown ? shown.name : "One tap. Dinner is chosen."}
+      <p className="display" style={{ fontSize: "1.7rem", textAlign: "center", padding: "0.7rem 1.2rem 0", minHeight: "4.6rem" }} aria-live="polite">
+        {phase === "spin" ? "Spinning the wheel…" : shown ? shown.name : "One tap. I'll choose."}
       </p>
 
       <div className="stack">
         {phase !== "spin" ? (
           <button type="button" className="btn btn-primary btn-block" onClick={spin}>
             <Sparkles size={18} aria-hidden />
-            {phase === "done" ? "Shuffle again" : "Surprise me"}
+            {phase === "done" ? "Spin again" : "Spin the wheel"}
           </button>
         ) : (
           <button type="button" className="btn btn-ghost btn-block" disabled>

@@ -1,45 +1,55 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #efe7dc;
-  --bg-elev: #f8f3ec;
-  --ink: #241c17;
-  --muted: #65584e;
-  --line: rgba(48, 28, 16, 0.12);
-  --glass: rgba(255, 250, 244, 0.58);
-  --glass-strong: rgba(255, 250, 244, 0.86);
-  --accent: #e24b24;
-  --on-accent: #fffaf7;
-  --warn: #7a4312;
-  --warn-bg: rgba(255, 186, 92, 0.34);
-  --warn-line: rgba(168, 96, 22, 0.38);
-  --shadow: 0 18px 50px rgba(80, 36, 12, 0.1);
-  --glow-a: #ffd0b8;
-  --glow-b: #ead9ff;
-  --glow-c: #ffe3b5;
-  --dock: rgba(255, 250, 244, 0.94);
+  --bg: #fbf3e8;
+  --bg-elev: #fffaf4;
+  --ink: #3d2c24;
+  --muted: #7a6558;
+  --line: rgba(120, 72, 48, 0.14);
+  --glass: rgba(255, 248, 240, 0.72);
+  --glass-strong: rgba(255, 250, 245, 0.92);
+  --accent: #e8876a;
+  --on-accent: #fffaf6;
+  --peach: #ffd3c2;
+  --mint: #c8ead6;
+  --butter: #ffe7a3;
+  --lavender: #e6d8f6;
+  --warn: #7a4e28;
+  --warn-bg: #ffe7c2;
+  --warn-line: rgba(196, 130, 64, 0.45);
+  --shadow: 0 16px 40px rgba(120, 72, 48, 0.1);
+  --glow-a: #ffd8c4;
+  --glow-b: #d9f3e4;
+  --glow-c: #efe4ff;
+  --dock: rgba(255, 248, 240, 0.94);
+  --em: #d36b52;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0b0d12;
-    --bg-elev: #161a22;
-    --ink: #f6f1ea;
-    --muted: #b7ab9f;
-    --line: rgba(255, 244, 230, 0.12);
-    --glass: rgba(20, 24, 32, 0.66);
-    --glass-strong: rgba(16, 19, 27, 0.9);
-    --accent: #ff8a5b;
-    --on-accent: #2a110b;
-    --warn: #ffd7ae;
-    --warn-bg: rgba(255, 166, 82, 0.16);
-    --warn-line: rgba(255, 186, 120, 0.42);
-    --shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
-    --glow-a: #4a241c;
-    --glow-b: #1c2548;
-    --glow-c: #3a1830;
-    --dock: rgba(12, 14, 22, 0.94);
+    --bg: #2a211c;
+    --bg-elev: #3a2e27;
+    --ink: #fff6ec;
+    --muted: #e4cbb6;
+    --line: rgba(255, 228, 204, 0.14);
+    --glass: rgba(58, 44, 36, 0.72);
+    --glass-strong: rgba(48, 36, 30, 0.92);
+    --accent: #ffb089;
+    --on-accent: #3d2418;
+    --peach: #6a4034;
+    --mint: #3d5346;
+    --butter: #6a5830;
+    --lavender: #4c425c;
+    --warn: #ffe1c2;
+    --warn-bg: #5a3d28;
+    --warn-line: rgba(255, 206, 150, 0.4);
+    --shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    --glow-a: #5c3a32;
+    --glow-b: #2f4638;
+    --glow-c: #3d3450;
+    --dock: rgba(48, 36, 30, 0.94);
+    --em: #ffc2a8;
     color-scheme: dark;
   }
 }
@@ -57,7 +67,7 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  font-family: "Outfit Variable", ui-sans-serif, system-ui, sans-serif;
+  font-family: "Nunito Variable", "Nunito", ui-rounded, system-ui, sans-serif;
   font-size: 16px;
   line-height: 1.45;
   background: var(--bg);
@@ -127,11 +137,11 @@ img {
 }
 
 .pb-dock {
-  padding-bottom: calc(112px + env(safe-area-inset-bottom));
+  padding-bottom: calc(124px + env(safe-area-inset-bottom));
 }
 
 .display {
-  font-family: "Fraunces Variable", Georgia, "Times New Roman", serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-weight: 560;
   font-size: clamp(2.15rem, 9vw, 2.75rem);
   line-height: 0.98;
@@ -140,8 +150,8 @@ img {
 }
 
 .display em {
-  font-style: italic;
-  font-weight: 500;
+  font-style: normal;
+  color: var(--em);
 }
 
 .eyebrow,
@@ -177,7 +187,7 @@ img {
 
 .card {
   position: relative;
-  border-radius: 22px;
+  border-radius: 28px;
   overflow: hidden;
   min-width: 0;
 }
@@ -237,7 +247,7 @@ img {
 .slot strong,
 .pick strong {
   margin: 0;
-  font-family: "Fraunces Variable", Georgia, serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-weight: 560;
   font-size: 1.05rem;
   line-height: 1.15;
@@ -307,7 +317,7 @@ img {
 
 .today-copy h2 {
   margin: 0.15rem 0 0.2rem;
-  font-family: "Fraunces Variable", Georgia, serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-weight: 560;
   font-size: 1.9rem;
   line-height: 1.02;
@@ -403,7 +413,7 @@ img {
 .select-wrap select,
 .text-chip {
   flex: none;
-  min-height: 38px;
+  min-height: 44px;
   border-radius: 999px;
   padding: 0.35rem 0.8rem;
   border: 1px solid var(--line);
@@ -471,15 +481,16 @@ img {
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  min-height: 48px;
-  padding: 0.7rem 1rem;
+  min-height: 52px;
+  padding: 0.75rem 1.1rem;
   border-radius: 999px;
-  font-weight: 650;
+  font-weight: 750;
   border: 1px solid transparent;
+  transition: transform 0.35s cubic-bezier(0.34, 1.4, 0.64, 1), background 0.2s ease;
 }
 
 .btn:active {
-  transform: scale(0.98);
+  transform: scale(0.96);
 }
 
 .btn-primary {
@@ -509,8 +520,8 @@ img {
   transform: translateX(-50%);
   bottom: calc(10px + env(safe-area-inset-bottom));
   width: min(calc(100% - 20px), 456px);
-  height: 66px;
-  border-radius: 24px;
+  height: 74px;
+  border-radius: 32px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   background: var(--dock);
@@ -525,7 +536,7 @@ img {
   align-items: center;
   justify-content: center;
   gap: 0.15rem;
-  font-size: 0.68rem;
+  font-size: 0.74rem;
   font-weight: 650;
   color: var(--muted);
   border-radius: 18px;
@@ -593,7 +604,7 @@ img {
 
 .detail-title h1 {
   margin: 0.15rem 0 0;
-  font-family: "Fraunces Variable", Georgia, serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-weight: 560;
   font-size: 2.15rem;
   line-height: 1.02;
@@ -619,7 +630,7 @@ img {
 
 .facts strong {
   display: block;
-  font-family: "Fraunces Variable", Georgia, serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-weight: 560;
   font-size: 1rem;
   line-height: 1.2;
@@ -673,7 +684,7 @@ img {
 .sheet h2,
 .block h2 {
   margin: 0;
-  font-family: "Fraunces Variable", Georgia, serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-weight: 560;
   font-size: 1.55rem;
   letter-spacing: -0.03em;
@@ -757,7 +768,7 @@ img {
   border-radius: 999px;
   background: var(--accent);
   color: var(--on-accent);
-  font-family: "Outfit Variable", sans-serif;
+  font-family: "Nunito Variable", sans-serif;
   font-size: 0.78rem;
   font-weight: 700;
   vertical-align: 1px;
@@ -854,7 +865,7 @@ img {
   left: 50%;
   transform: translateX(-50%);
   width: min(calc(100% - 20px), 456px);
-  bottom: calc(86px + env(safe-area-inset-bottom));
+  bottom: calc(96px + env(safe-area-inset-bottom));
   display: grid;
   grid-template-columns: 1fr 1.35fr;
   gap: 0.45rem;
@@ -919,7 +930,7 @@ img {
 }
 
 .plate-photo strong {
-  font-family: "Fraunces Variable", Georgia, serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-size: 1.7rem;
   font-weight: 560;
 }
@@ -1001,7 +1012,7 @@ img {
 
 .cook-card h1 {
   margin: 0.35rem 0 0;
-  font-family: "Fraunces Variable", Georgia, serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-weight: 560;
   font-size: 2.5rem;
   line-height: 1.02;
@@ -1052,7 +1063,7 @@ img {
 
 .timer strong {
   display: block;
-  font-family: "Fraunces Variable", Georgia, serif;
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", ui-rounded, sans-serif;
   font-size: 1.8rem;
   font-weight: 560;
   line-height: 1;
@@ -1324,6 +1335,132 @@ img {
   height: 1px;
   overflow: hidden;
   clip: rect(0 0 0 0);
+}
+
+.hero-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.mascot {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  animation: floaty 3.4s ease-in-out infinite;
+}
+
+.cat-emoji {
+  margin-right: 0.2rem;
+}
+
+.machine {
+  margin: 1.1rem auto 0;
+  width: min(86%, 340px);
+  padding: 0.7rem;
+  border-radius: 36px;
+  background: linear-gradient(180deg, var(--peach), var(--lavender));
+  box-shadow: var(--shadow);
+}
+
+.machine-window {
+  position: relative;
+  height: 168px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--bg-elev);
+  border: 3px solid rgba(255, 255, 255, 0.7);
+}
+
+.machine-window img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.machine-idle {
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+.machine-idle .mascot {
+  width: 96px;
+  height: 96px;
+}
+
+.reel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem;
+  text-align: center;
+  background: var(--bg-elev);
+}
+
+.reel strong {
+  font-family: "Fredoka Variable", "Fredoka", "Nunito Variable", sans-serif;
+  font-size: 1.55rem;
+  font-weight: 560;
+  line-height: 1.15;
+}
+
+.reel.is-rolling strong {
+  animation: slot-hop 0.18s ease-out;
+}
+
+.machine.is-done .machine-window {
+  animation: settle 0.5s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.confetti {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.confetti span {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  width: 12px;
+  height: 16px;
+  border-radius: 6px;
+  animation: burst 0.9s cubic-bezier(0.16, 0.84, 0.32, 1) forwards;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes slot-hop {
+  from {
+    transform: translateY(14px);
+    opacity: 0.4;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes burst {
+  to {
+    transform: translate(calc((var(--i) - 12) * 16px), calc(-80px - (var(--i) % 6) * 42px)) rotate(calc(var(--i) * 28deg));
+    opacity: 0;
+  }
 }
 
 @keyframes rise {
