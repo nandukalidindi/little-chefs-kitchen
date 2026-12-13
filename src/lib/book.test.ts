@@ -129,17 +129,12 @@ describe("the book", () => {
         if (step.technique) expect(TECHNIQUES[step.technique], step.technique).toBeTruthy();
       }
     }
-    const photographed = [
-      "chxmuffins", "keemapara", "chxhash", "congee", "omrolls", "chxapple",
-      "nuggets", "butter", "curry", "soup", "pasta", "pesto", "tacos",
-      "khichdi", "palak", "curdrice", "meatballs", "salmon", "quinoa", "risotto",
-      "pancakes", "oatcups", "eggmuffins", "ragidosa", "upma", "chilla",
-    ];
-    for (const id of photographed) {
-      const full = getRecipe(id)!;
-      expect(STEP_PHOTOS[id]).toBe(full.steps.length);
+    expect(Object.keys(STEP_PHOTOS).sort()).toEqual(RECIPES.map((recipe) => recipe.id).sort());
+    for (const recipe of RECIPES) {
+      const full = getRecipe(recipe.id)!;
+      expect(STEP_PHOTOS[recipe.id], recipe.id).toBe(full.steps.length);
       for (let n = 1; n <= full.steps.length; n += 1) {
-        expect(existsSync(`public/steps/${id}/${n}.webp`), `${id}/${n}`).toBe(true);
+        expect(existsSync(`public/steps/${recipe.id}/${n}.webp`), `${recipe.id}/${n}`).toBe(true);
       }
     }
     for (const id of Object.keys(TECHNIQUES)) {
