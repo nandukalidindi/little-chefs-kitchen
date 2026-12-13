@@ -45,6 +45,23 @@ describe("the book", () => {
     expect(paneer.map((recipe) => recipe.id)).toContain("palak");
     const indian = filterRecipes(RECIPES, { q: "", cat: "All", cuisine: "Indian", quick: false, chicken: false });
     expect(indian.every((recipe) => recipe.cuisine === "Indian")).toBe(true);
+    const chickenBreakfast = [
+      "chxmuffins",
+      "keemapara",
+      "chxhash",
+      "congee",
+      "omrolls",
+      "chxapple",
+    ];
+    const matches = filterRecipes(RECIPES, { q: "", cat: "Breakfast", cuisine: "All", quick: false, chicken: true });
+    for (const id of chickenBreakfast) {
+      const recipe = matches.find((item) => item.id === id);
+      expect(recipe, id).toBeTruthy();
+      expect(recipe?.cat).toBe("Breakfast");
+      expect(recipe?.allergens?.length).toBeGreaterThan(0);
+      expect(PHOTOS[id]?.src).toContain(`/img/${id}-`);
+      expect(pickSurprise(matches, "pancakes").id).not.toBe("pancakes");
+    }
   });
 
   it("seeds the week from the written rotation and builds one grocery list", () => {

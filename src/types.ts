@@ -27,6 +27,8 @@ export type Recipe = {
   steps: Step[];
   /** How to serve it safely at 17 months. */
   tip: string;
+  /** Common allergens in this version. Omitted on the original book. */
+  allergens?: string;
   store: string;
   swap: string;
   src: string;

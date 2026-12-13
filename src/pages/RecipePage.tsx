@@ -119,6 +119,13 @@ export function RecipePage() {
           <p>{recipe.tip}</p>
         </aside>
 
+        {recipe.allergens ? (
+          <div className="keep">
+            <span>Allergens</span>
+            <p>{recipe.allergens}</p>
+          </div>
+        ) : null}
+
         <section>
           <div className="section-head">
             <div>

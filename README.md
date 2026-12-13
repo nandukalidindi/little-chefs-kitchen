@@ -40,6 +40,7 @@ Fields, all of them as published, not paraphrased:
 | `ing` | Ingredient lines, amounts included |
 | `steps` | `{ t, d }` title and detail |
 | `tip` | The 17-month safety note |
+| `allergens` | Optional. Common allergens in this version |
 | `store`, `swap` | Storage and the variation |
 | `src`, `site` | Source URL and site name |
 | `video` | Optional `{ title, href, site }`. YouTube links embed. `.mp4` links use a video player |

@@ -1517,6 +1517,283 @@ export const RECIPES: Recipe[] = [
     "swap": "Mango and banana, or strawberry with yogurt.",
     "src": "https://www.yummytoddlerfood.com/peach-popsicles/",
     "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "chxmuffins",
+    "name": "Chicken and Veggie Egg Muffins",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "16 min",
+    "mins": 26,
+    "serves": "12 mini muffins",
+    "why": "Soft egg cups she can hold, with chicken and vegetables already in tiny pieces.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1 cup finely shredded cooked chicken",
+      "6 large eggs",
+      "½ cup finely diced red bell pepper",
+      "½ cup finely chopped baby spinach",
+      "¼ cup shredded mild cheddar",
+      "2 tbsp all-purpose flour",
+      "Oil, for the tin"
+    ],
+    "steps": [
+      {
+        "t": "Heat the oven",
+        "d": "Heat the oven to 375°F (190°C). Grease a 12-cup mini muffin tin well."
+      },
+      {
+        "t": "Use cooked chicken",
+        "d": "The chicken should already be cooked to 165°F (74°C) and cooled enough to handle. Shred it finer than a pea. Skip this if you are using leftover roast chicken."
+      },
+      {
+        "t": "Stir",
+        "d": "Beat the eggs, then stir in the chicken, pepper, spinach, cheddar, and flour. No salt."
+      },
+      {
+        "t": "Bake",
+        "d": "Spoon into the tin and bake 14–16 min, until the centers are set and a piece of chicken is steaming hot."
+      },
+      {
+        "t": "Cool",
+        "d": "Rest in the tin 5 min, then loosen the edges. Cool until warm, not hot, before she eats."
+      }
+    ],
+    "tip": "Cut each muffin into small soft pieces. The pepper and chicken should squash between your fingers. No honey.",
+    "allergens": "Egg, milk, and wheat. Leave out the cheddar if milk is new for her.",
+    "store": "Fridge, covered, up to 3 days. Freeze up to 2 months. Thaw in the fridge and warm until steaming, then cool to warm before serving.",
+    "swap": "Swap the pepper for finely grated carrot or cooked broccoli cut very small.",
+    "src": "https://www.yummytoddlerfood.com/easy-sausage-egg-muffins/",
+    "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "keemapara",
+    "name": "Soft Chicken Keema Paratha",
+    "cat": "Breakfast",
+    "cuisine": "Indian",
+    "prep": "20 min",
+    "cook": "25 min",
+    "mins": 45,
+    "serves": "6 small parathas",
+    "why": "A soft bread with a moist chicken filling, familiar if she already likes dal and rice.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "250 g minced chicken",
+      "¼ cup finely grated carrot",
+      "¼ cup frozen peas",
+      "1 small tomato, finely chopped",
+      "¼ tsp ground turmeric",
+      "½ tsp ground coriander",
+      "1 tsp oil, plus more for the tawa",
+      "1 cup whole wheat atta",
+      "Water, to knead",
+      "Plain whole-milk yogurt, to serve"
+    ],
+    "steps": [
+      {
+        "t": "Cook the keema",
+        "d": "Warm the oil, add the tomato, turmeric, and coriander, then the minced chicken, carrot, and peas. Stir and cook 6–8 min, breaking it up, until the chicken reads 165°F (74°C) and the filling is moist but not watery. No salt and no chilli. Cool completely."
+      },
+      {
+        "t": "Rest the dough",
+        "d": "Knead the atta with water into a soft dough. Cover and rest 15 min."
+      },
+      {
+        "t": "Stuff",
+        "d": "Divide the dough into 6 balls. Roll each into a small circle, add a spoon of cooled keema, seal, and roll gently so the bread stays soft rather than thin and crisp."
+      },
+      {
+        "t": "Griddle",
+        "d": "Cook on a medium tawa 2–3 min a side, with a few drops of oil, until both sides have light brown spots and the center is hot."
+      }
+    ],
+    "tip": "Tear into soft pea-size bits and check the peas are squishable. Serve with yogurt. The linked video uses more spice and salt; this version leaves those out.",
+    "allergens": "Wheat. Milk if you add yogurt. No nuts.",
+    "store": "Filling keeps in the fridge 2 days, or freeze the cooled keema up to 1 month. Cooked parathas keep in the fridge 2 days. Warm until steaming, then cool before serving. Do not refreeze once thawed.",
+    "swap": "Stir the same keema into the ragi dosa batter in this book instead of stuffing a paratha.",
+    "src": "https://www.yummytummyaarthi.com/chicken-keema-paratha-recipe-stuffed/",
+    "site": "Yummy Tummy Aarthi",
+    "video": {
+      "title": "Chicken keema paratha",
+      "href": "https://www.youtube.com/watch?v=1JTzqZukLVE",
+      "site": "YouTube"
+    }
+  },
+  {
+    "id": "chxhash",
+    "name": "Chicken Sweet Potato Breakfast Hash",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "12 min",
+    "mins": 22,
+    "serves": "2 toddler bowls plus a parent plate",
+    "why": "Sweet, soft potato with chicken she can pinch up.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1 medium sweet potato, peeled and cut into ¼-inch cubes",
+      "1 cup finely shredded cooked chicken",
+      "½ cup finely chopped baby spinach",
+      "1 tsp oil",
+      "2 tbsp water"
+    ],
+    "steps": [
+      {
+        "t": "Soften the potato",
+        "d": "Warm the oil in a skillet. Add the sweet potato and water, cover, and cook 8–10 min, stirring once, until a cube mashes easily. Add a splash more water if the pan dries."
+      },
+      {
+        "t": "Warm the chicken",
+        "d": "Stir in chicken that is already cooked to 165°F (74°C), then the spinach. Cook uncovered 2–3 min until the spinach wilts and the chicken is steaming hot. No salt."
+      },
+      {
+        "t": "Cool",
+        "d": "Rest until warm. Mash any cube that does not squash easily."
+      }
+    ],
+    "tip": "Pieces should be smaller than her fingertip and soft all the way through. Skip pepper on her portion.",
+    "allergens": "None of the major allergens in the hash itself.",
+    "store": "Fridge up to 3 days. Freeze in small portions up to 1 month. Reheat until steaming, then cool and mash again if it firms up.",
+    "swap": "Use cooked carrot cubes when you are out of sweet potato.",
+    "src": "https://nicababy.com/en/recipes/savory-sweet-potato-and-chicken-hash",
+    "site": "Nica Baby"
+  },
+  {
+    "id": "congee",
+    "name": "Silky Chicken Congee",
+    "cat": "Breakfast",
+    "cuisine": "Chinese",
+    "prep": "5 min",
+    "cook": "50 min",
+    "mins": 55,
+    "serves": "4 small bowls",
+    "why": "A warm rice porridge she can spoon, with chicken cooked until it shreds.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "½ cup jasmine rice, rinsed",
+      "5 cups water",
+      "2 boneless skinless chicken thighs (about 200 g)",
+      "1 thin slice fresh ginger (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Simmer",
+        "d": "Put the rice, water, chicken, and ginger in a pot. Bring to a boil, then keep at a gentle simmer 45–50 min, stirring every 10 min so it does not stick."
+      },
+      {
+        "t": "Shred",
+        "d": "Lift out the chicken. It should read 165°F (74°C). Discard the ginger. Shred the meat very fine and stir it back in."
+      },
+      {
+        "t": "Soften the rice",
+        "d": "Whisk for about 1 min so the rice breaks into a creamy porridge. Loosen with hot water if it is thicker than yogurt. No salt and no soy sauce."
+      }
+    ],
+    "tip": "Cool until warm and check there are no firm bits of chicken. Offer it on a spoon. The linked video salts the porridge; leave salt out of her bowl.",
+    "allergens": "None of the major allergens. It is rice and chicken.",
+    "store": "Fridge up to 3 days. It thickens as it cools, so loosen with water when you reheat. Freeze up to 1 month. Reheat until steaming, stir, and cool. Do not reheat a portion twice.",
+    "swap": "Stir in a spoon of finely chopped spinach for the last 3 min.",
+    "src": "https://littlelifewithlala.com/chicken-congee-for-babies/",
+    "site": "Little Life with Lala",
+    "video": {
+      "title": "Chicken rice porridge",
+      "href": "https://www.youtube.com/watch?v=v7oaJncAZvg",
+      "site": "YouTube"
+    }
+  },
+  {
+    "id": "omrolls",
+    "name": "Chicken and Spinach Omelette Rolls",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "5 min",
+    "cook": "8 min",
+    "mins": 13,
+    "serves": "3 rolls",
+    "why": "A thin egg roll she can hold, with spinach and chicken in the spiral.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "3 large eggs",
+      "1 tbsp milk",
+      "⅓ cup finely shredded cooked chicken",
+      "½ cup finely chopped baby spinach",
+      "1 tsp oil"
+    ],
+    "steps": [
+      {
+        "t": "Beat",
+        "d": "Whisk the eggs and milk. Stir in the chicken and spinach. The chicken should already be cooked to 165°F (74°C)."
+      },
+      {
+        "t": "Cook a thin round",
+        "d": "Warm a third of the oil in a small nonstick pan over low heat. Pour in a third of the eggs and tilt the pan. Cook about 2 min, until the top looks matte and set."
+      },
+      {
+        "t": "Roll and cool",
+        "d": "Slide it out, roll into a log while it is flexible, and let it cool 2 min so the center is not steamy. Repeat with the rest."
+      },
+      {
+        "t": "Slice",
+        "d": "Cut into small coins. Halve any coin that feels large for her."
+      }
+    ],
+    "tip": "The egg should be fully set, with no wet center, and cool enough to hold. No honey.",
+    "allergens": "Egg and milk.",
+    "store": "Fridge up to 2 days. Freeze the cooled rolls up to 1 month and thaw in the fridge. Warm gently until just hot, then cool before slicing.",
+    "swap": "Use finely chopped cooked broccoli instead of spinach.",
+    "src": "https://www.yummytoddlerfood.com/easy-baby-omelette/",
+    "site": "Yummy Toddler Food"
+  },
+  {
+    "id": "chxapple",
+    "name": "Chicken and Apple Breakfast Patties",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "10 min",
+    "mins": 20,
+    "serves": "8 small patties",
+    "why": "Mildly sweet, soft chicken cakes with apple, and no sausage casing to chew.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "250 g ground chicken thigh",
+      "½ small apple, peeled, grated, and squeezed dry",
+      "2 tbsp quick oats",
+      "¼ tsp dried sage",
+      "1 tsp oil"
+    ],
+    "steps": [
+      {
+        "t": "Mix",
+        "d": "Stir the chicken, apple, oats, and sage just until combined. No salt, no honey, and no maple syrup."
+      },
+      {
+        "t": "Shape",
+        "d": "With damp hands, form 8 small patties about ½ inch thick."
+      },
+      {
+        "t": "Brown",
+        "d": "Warm the oil over medium heat. Cook 4–5 min a side, until both sides are golden and the center of a patty reads 165°F (74°C)."
+      },
+      {
+        "t": "Rest",
+        "d": "Rest 3 min. Break her portion into moist pea-size crumbs."
+      }
+    ],
+    "tip": "Thigh meat stays softer than breast. If a crumb feels dry or firm, offer a smaller piece with a sip of milk or a spoon of yogurt. No whole nuts.",
+    "allergens": "Oats, which contain gluten unless the package says certified gluten-free. No egg, milk, nuts, or honey in the patties.",
+    "store": "Fridge up to 3 days. Freeze cooled patties up to 2 months. Reheat until the center is 165°F (74°C), then cool and crumble again.",
+    "swap": "A spoon of finely grated cooked carrot instead of apple.",
+    "src": "https://mybabynutri.com/recipes/chicken-apple-sausage-fingers/",
+    "site": "myBabyNUTRI",
+    "extra": [
+      {
+        "title": "How to cut no-sugar breakfast sausage for little ones",
+        "href": "https://babyledbliss.com/no-sugar-apple-breakfast-sausage/",
+        "site": "Baby Led Bliss"
+      }
+    ]
   }
 ];
 
