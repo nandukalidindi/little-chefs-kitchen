@@ -129,7 +129,10 @@ describe("the book", () => {
         if (step.technique) expect(TECHNIQUES[step.technique], step.technique).toBeTruthy();
       }
     }
-    const photographed = ["chxmuffins", "keemapara", "chxhash", "congee", "omrolls", "chxapple"];
+    const photographed = [
+      "chxmuffins", "keemapara", "chxhash", "congee", "omrolls", "chxapple",
+      "nuggets", "butter", "curry", "soup", "pasta", "pesto", "tacos",
+    ];
     for (const id of photographed) {
       const full = getRecipe(id)!;
       expect(STEP_PHOTOS[id]).toBe(full.steps.length);

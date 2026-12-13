@@ -11,6 +11,13 @@ export const STEP_PHOTOS: Record<string, number> = {
   congee: 5,
   omrolls: 5,
   chxapple: 5,
+  nuggets: 5,
+  butter: 5,
+  curry: 6,
+  soup: 5,
+  pasta: 5,
+  pesto: 5,
+  tacos: 4,
 };
 
 export function stepPhotoPath(recipeId: string, index: number): string | undefined {
