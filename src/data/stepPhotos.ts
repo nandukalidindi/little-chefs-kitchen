@@ -25,6 +25,12 @@ export const STEP_PHOTOS: Record<string, number> = {
   salmon: 3,
   quinoa: 4,
   risotto: 3,
+  pancakes: 5,
+  oatcups: 4,
+  eggmuffins: 4,
+  ragidosa: 5,
+  upma: 6,
+  chilla: 5,
 };
 
 export function stepPhotoPath(recipeId: string, index: number): string | undefined {

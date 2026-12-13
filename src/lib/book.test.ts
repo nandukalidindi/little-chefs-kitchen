@@ -133,6 +133,7 @@ describe("the book", () => {
       "chxmuffins", "keemapara", "chxhash", "congee", "omrolls", "chxapple",
       "nuggets", "butter", "curry", "soup", "pasta", "pesto", "tacos",
       "khichdi", "palak", "curdrice", "meatballs", "salmon", "quinoa", "risotto",
+      "pancakes", "oatcups", "eggmuffins", "ragidosa", "upma", "chilla",
     ];
     for (const id of photographed) {
       const full = getRecipe(id)!;
