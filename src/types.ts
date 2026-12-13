@@ -7,7 +7,20 @@ export type SlotId = (typeof SLOT_IDS)[number];
 export type DayPlan = Record<SlotId, string | null>;
 export type Planner = Record<DayId, DayPlan>;
 
-export type Step = { t: string; d: string };
+export type Step = {
+  t: string;
+  d: string;
+  /** Id of a reusable technique card, when this step uses a skill a first-timer may not know. */
+  technique?: string;
+};
+
+export type RecipeGuide = {
+  equipment: string[];
+  prep: string[];
+  total: string;
+  handsOn: string;
+  mistakes: string[];
+};
 
 export type ExternalLink = { title: string; href: string; site: string };
 
@@ -35,6 +48,8 @@ export type Recipe = {
   site: string;
   video?: ExternalLink;
   extra?: ExternalLink[];
+  /** Beginner walkthrough. Present when the method has been expanded. */
+  guide?: RecipeGuide;
 };
 
 export type Rating = "loved" | "meh" | "no";

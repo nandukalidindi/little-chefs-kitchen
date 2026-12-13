@@ -105,3 +105,5 @@ scripts/make-icons.mjs
 ```
 
 Cook mode keeps the screen awake where the Wake Lock API exists, and turns times in a step (“3–4 min”, “20–30 sec”, “4–5 min a side”) into a countdown. A range starts from the longer end.
+
+Each recipe opens as a first-timer walkthrough: equipment, what to prep, small steps with heat and doneness cues, a technique card where a skill is new, and a last step for serving a 17-month-old. Step photos live in `public/steps/` and are cached when you open a recipe, or when you tap “Save this recipe for offline.” They are not part of the install cache, so the app stays light.

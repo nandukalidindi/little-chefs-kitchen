@@ -1,7 +1,9 @@
 import { ChevronLeft, Heart, Shuffle } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { DishPhoto, photoMeta, photoSrc } from "../components/DishPhoto";
+import { recipeMediaUrls, StepPhoto, TechniqueButton } from "../components/StepMedia";
+import { cacheUrls, type SaveResult } from "../lib/offline";
 import { RatingBar } from "../components/RatingBar";
 import { VideoEmbed } from "../components/VideoEmbed";
 import { getRecipe, RECIPES } from "../data/recipes";
@@ -24,17 +26,26 @@ function backTarget(state: unknown) {
 
 export function RecipePage() {
   const { id = "" } = useParams();
-  const recipe = getRecipe(id);
+  const recipe = useMemo(() => getRecipe(id), [id]);
   const navigate = useNavigate();
   const location = useLocation();
   const { filters } = useFilters();
   const kitchen = useKitchen();
   const [factor, setFactor] = useState(1);
   const [madeAt, setMadeAt] = useState<string | null>(null);
+  const [offline, setOffline] = useState<SaveResult | null>(null);
 
   useEffect(() => {
     setFactor(1);
     setMadeAt(null);
+    setOffline(null);
+  }, [id]);
+
+  useEffect(() => {
+    const current = getRecipe(id);
+    if (!current) return;
+    const techniques = current.steps.map((step) => step.technique).filter((item): item is string => Boolean(item));
+    void cacheUrls(recipeMediaUrls(current.id, techniques, photoSrc(current.id)));
   }, [id]);
 
   useEffect(() => {
@@ -154,17 +165,71 @@ export function RecipePage() {
           </ul>
         </section>
 
+        {recipe.guide ? (
+          <section>
+            <div className="section-head">
+            <div>
+              <h2>Before you start</h2>
+              <p>
+                {recipe.guide.total} total · {recipe.guide.handsOn} hands-on
+              </p>
+            </div>
+          </div>
+            <div className="keep">
+              <span>Equipment</span>
+              <ul className="plain-list">
+                {recipe.guide.equipment.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="keep">
+              <span>Do this first</span>
+              <ul className="plain-list">
+                {recipe.guide.prep.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+            <button
+              type="button"
+              className="btn btn-ghost save-offline"
+              onClick={() => {
+                const techniques = recipe.steps.map((step) => step.technique).filter((item): item is string => Boolean(item));
+                void cacheUrls(recipeMediaUrls(recipe.id, techniques, photoSrc(recipe.id))).then(setOffline);
+              }}
+            >
+              {offline === "saved" ? "Saved for offline" : offline === "partial" ? "Saved what we could" : "Save this recipe for offline"}
+            </button>
+          </section>
+        ) : null}
+
         <section>
           <h2>Method</h2>
           <ol className="steps">
-            {recipe.steps.map((step) => (
-              <li key={step.t}>
+            {recipe.steps.map((step, index) => (
+              <li key={`${step.t}-${index}`}>
+                <StepPhoto recipeId={recipe.id} index={index} alt={`${recipe.name}: ${step.t}`} />
                 <h3>{step.t}</h3>
                 <p>{step.d}</p>
+                <TechniqueButton id={step.technique} />
               </li>
             ))}
           </ol>
         </section>
+
+        {recipe.guide ? (
+          <section>
+            <h2>If this happens</h2>
+            <ul className="steps">
+              {recipe.guide.mistakes.map((item) => (
+                <li key={item}>
+                  <p>{item}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
 
         <div className="keep">
           <span>Storage</span>

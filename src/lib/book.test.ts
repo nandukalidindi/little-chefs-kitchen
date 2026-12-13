@@ -1,6 +1,9 @@
 import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { RECIPES } from "../data/recipes";
+import { GUIDES } from "../data/guides";
+import { STEP_PHOTOS } from "../data/stepPhotos";
+import { TECHNIQUES } from "../data/techniques";
+import { getRecipe, RECIPES } from "../data/recipes";
 import { SUGGESTED_WEEK, UP_NEXT, WEEK_ROTATION } from "../data/week";
 import { PHOTOS } from "../generated/photos";
 import { filterRecipes, isChicken } from "./filters";
@@ -110,5 +113,32 @@ describe("the book", () => {
     }
     expect(parseBackup({ hello: "no" }).ok).toBe(false);
     expect(parseBackup("nope").ok).toBe(false);
+  });
+
+  it("walks a first-timer through every recipe without changing the ingredient list", () => {
+    expect(Object.keys(GUIDES).sort()).toEqual(RECIPES.map((recipe) => recipe.id).sort());
+    for (const recipe of RECIPES) {
+      const full = getRecipe(recipe.id);
+      expect(full?.guide?.equipment.length).toBeGreaterThan(0);
+      expect(full?.guide?.prep.length).toBeGreaterThan(0);
+      expect(full?.guide?.mistakes.length).toBeGreaterThan(0);
+      expect(full?.steps.at(-1)?.t).toBe("Serve it to a 17-month-old");
+      expect(full?.ing).toEqual(recipe.ing);
+      expect(full?.src).toBe(recipe.src);
+      for (const step of full?.steps ?? []) {
+        if (step.technique) expect(TECHNIQUES[step.technique], step.technique).toBeTruthy();
+      }
+    }
+    const photographed = ["chxmuffins", "keemapara", "chxhash", "congee", "omrolls", "chxapple"];
+    for (const id of photographed) {
+      const full = getRecipe(id)!;
+      expect(STEP_PHOTOS[id]).toBe(full.steps.length);
+      for (let n = 1; n <= full.steps.length; n += 1) {
+        expect(existsSync(`public/steps/${id}/${n}.webp`), `${id}/${n}`).toBe(true);
+      }
+    }
+    for (const id of Object.keys(TECHNIQUES)) {
+      expect(existsSync(`public/steps/techniques/${id}.webp`), id).toBe(true);
+    }
   });
 });

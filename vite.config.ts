@@ -31,9 +31,21 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,svg,png,webp,ico,webmanifest,woff2}"],
+        globIgnores: ["**/steps/**"],
         navigateFallback: "index.html",
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         cleanupOutdatedCaches: true,
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.includes("/steps/") && url.pathname.endsWith(".webp"),
+            handler: "CacheFirst",
+            options: {
+              cacheName: "little-chef-steps",
+              expiration: { maxEntries: 160, maxAgeSeconds: 60 * 60 * 24 * 60 },
+              cacheableResponse: { statuses: [0, 200] },
+            },
+          },
+        ],
       },
     }),
     {

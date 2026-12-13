@@ -1,0 +1,24 @@
+/**
+ * How many step photos exist for a recipe, in order.
+ * A step at index i (0-based) has a photo when i < this count.
+ * Files live at public/steps/<id>/<n>.webp with n starting at 1.
+ * Technique cards live at public/steps/techniques/<id>.webp.
+ */
+export const STEP_PHOTOS: Record<string, number> = {
+  chxmuffins: 5,
+  keemapara: 5,
+  chxhash: 4,
+  congee: 5,
+  omrolls: 5,
+  chxapple: 5,
+};
+
+export function stepPhotoPath(recipeId: string, index: number): string | undefined {
+  const count = STEP_PHOTOS[recipeId] ?? 0;
+  if (index < 0 || index >= count) return undefined;
+  return `/steps/${recipeId}/${index + 1}.webp`;
+}
+
+export function techniquePhotoPath(techniqueId: string): string {
+  return `/steps/techniques/${techniqueId}.webp`;
+}

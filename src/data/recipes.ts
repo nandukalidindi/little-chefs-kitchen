@@ -1,3 +1,4 @@
+import { GUIDES } from "./guides";
 import type { Recipe } from "../types";
 
 /**
@@ -5,7 +6,8 @@ import type { Recipe } from "../types";
  *
  * To add a recipe: append one object to this array and add a photo at
  * photos/<id>.jpg (png and webp work too). Restart the dev server so the
- * photo is resized. Keep amounts, steps, sources, and links as published.
+ * photo is resized. Keep amounts, sources, and links as published.
+ * Beginner methods live in guides.ts and are merged by getRecipe.
  */
 export const RECIPES: Recipe[] = [
   {
@@ -1798,5 +1800,19 @@ export const RECIPES: Recipe[] = [
 ];
 
 export function getRecipe(id: string): Recipe | undefined {
-  return RECIPES.find((recipe) => recipe.id === id);
+  const recipe = RECIPES.find((item) => item.id === id);
+  if (!recipe) return undefined;
+  const guide = GUIDES[id];
+  if (!guide) return recipe;
+  return {
+    ...recipe,
+    steps: guide.steps,
+    guide: {
+      equipment: guide.equipment,
+      prep: guide.prep,
+      total: guide.total,
+      handsOn: guide.handsOn,
+      mistakes: guide.mistakes,
+    },
+  };
 }

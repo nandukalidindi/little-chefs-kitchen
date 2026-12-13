@@ -1,7 +1,9 @@
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { Confetti } from "../components/Confetti";
+import { StepPhoto, TechniqueButton } from "../components/StepMedia";
+import { stepPhotoPath } from "../data/stepPhotos";
 import { getRecipe } from "../data/recipes";
 import { tap } from "../lib/haptic";
 import { formatClock, parseTimers } from "../lib/timers";
@@ -47,7 +49,7 @@ function useWakeLock() {
 
 export function CookPage() {
   const { id = "" } = useParams();
-  const recipe = getRecipe(id);
+  const recipe = useMemo(() => getRecipe(id), [id]);
   const navigate = useNavigate();
   const awake = useWakeLock();
   const [index, setIndex] = useState(0);
@@ -182,13 +184,15 @@ export function CookPage() {
           }}
         >
           <article
-            className="cook-card"
+            className={stepPhotoPath(recipe.id, index) ? "cook-card has-photo" : "cook-card"}
             style={{ transform: `translateX(${Math.max(-72, Math.min(72, drag))}px)`, transition: drag ? "none" : "transform 0.2s ease" }}
             aria-live="polite"
           >
+            <StepPhoto recipeId={recipe.id} index={index} alt={`${recipe.name}: ${step?.t ?? "step"}`} eager frame="cook" />
             <p className="kicker">{index === 0 ? "One step at a time" : "Swipe when you're ready"}</p>
             <h1>{step?.t}</h1>
             <p className="body">{step?.d}</p>
+            <TechniqueButton id={step?.technique} />
             {timers.length > 0 ? (
               <div className="timer-row">
                 {timers.map((item) => (
