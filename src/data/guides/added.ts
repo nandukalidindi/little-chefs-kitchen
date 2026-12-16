@@ -172,4 +172,284 @@ export const ADDED_GUIDES: Record<string, Guide> = {
       },
     ],
   },
+  miniidli: {
+    equipment: [
+      "A small pot with a lid",
+      "A whisk or a stick blender",
+      "A mini idli stand, or a small greased bowl that fits in a steamer",
+      "A steamer or a pot with a rack and a lid",
+    ],
+    prep: [
+      "Use idli batter you already trust. It is salted. Do not add more salt to her idlis or her dip.",
+      "Dice the carrot or pumpkin smaller than a pea. Chop the tomato.",
+      "Leave the sambar powder in the jar. Most blends hide chilli and salt. Her dip is turmeric and cumin only.",
+    ],
+    total: "About 35 min once the batter is ready",
+    handsOn: "About 20 min",
+    mistakes: [
+      "The dip tastes hot: sambar powder went in. Cook a fresh batch with only turmeric and cumin. Adults can add chilli to their own bowls after hers is served.",
+      "The idli is gummy in the center: the steamer was not at a full steam, or you opened the lid. Steam 2 min more. A toothpick in the center should come out clean, and the idli should bounce back when pressed.",
+      "A curry leaf is still in her dip: fish it out. A whole leaf is hard and easy to choke on.",
+    ],
+    steps: [
+      {
+        t: "Cook the dal until it mashes",
+        d: "Rinse ⅓ cup toor dal. Put it in a pot with 1 small chopped tomato, ¼ cup finely diced carrot or pumpkin, ¼ tsp turmeric, and 1½ cups water. Simmer, covered, 15–20 min, until a dal grain mashes to paste with no firm center. Add a splash of water if it sticks. No salt and no chilli.",
+      },
+      {
+        t: "Make a thick, mild dip",
+        technique: "temper-spices",
+        d: "Whisk or blend the pot until smooth. Stir in ½ tsp cumin. Simmer 3 min. It should sit like a thick dip, not a soup. If you want the temper, warm 1 tsp ghee, add a pinch of mustard seeds and a few curry leaves for 30 sec until they pop, then stir that in. Lift out every curry leaf before her bowl is filled. Adults can add sambar powder or chilli to their own dip after.",
+      },
+      {
+        t: "Fill the moulds",
+        d: "Grease mini idli moulds with ghee or oil, including the rims. Spoon in 1½ cups idli batter so each cup is about ¾ full. Do not add salt. If you have no moulds, grease a small heatproof bowl and steam one thicker idli, then cut it.",
+      },
+      {
+        t: "Steam until a toothpick is clean",
+        d: "Steam over boiling water 7–8 min. Do not open the lid in the first 6 min. Done means a toothpick in the center comes out clean and the top springs back. Rest 3 min, then unmould. Halve any idli bigger than a thumb. The inside should be pillowy and moist, not wet batter.",
+      },
+      {
+        t: "Serve it to a 17-month-old",
+        d: "Cool the idlis and the dip until warm on your lip, not hot. Put the dip in a small bowl so she can dip, rather than pouring it over. A little ghee on the idli keeps it soft. Check again for curry leaves. No chilli in her portion.",
+      },
+    ],
+  },
+  salcakes: {
+    equipment: [
+      "A fork, for flaking and for checking bones",
+      "A mixing bowl",
+      "A lined baking tray",
+      "An oven at 400°F (200°C)",
+    ],
+    prep: [
+      "Cook the salmon first until it is opaque and flakes, about 145°F (63°C) in the thickest part. Cool it.",
+      "Run your fingers through every flake and pull out bones and skin. One thin bone is enough to hurt.",
+      "Mash the sweet potato until no firm lumps remain. Chop the spinach very fine.",
+    ],
+    total: "About 35 min",
+    handsOn: "About 15 min",
+    mistakes: [
+      "You find a bone after shaping: stop and flake the whole batch again under a bright light. Do not serve a cake you have not checked.",
+      "The mix will not hold: it is too wet. Stir in a spoon of breadcrumbs or ground oats at a time until a damp handful keeps a soft, flat shape.",
+      "The outside is hard: the oven ran long or the cakes were thin and dry. They should be lightly golden and soft inside. Next time, check at 12 min.",
+    ],
+    steps: [
+      {
+        t: "Flake the salmon and hunt for bones",
+        d: "Take 6 oz (170 g) cooked salmon. It should already be opaque and flaking, with no translucent center. Discard skin. Pull the fish into flakes with a fork, then pinch through every flake. Remove every bone, even the hair-thin ones. Set the flakes aside.",
+      },
+      {
+        t: "Mix a soft base",
+        d: "Stir 1 cup mashed cooked sweet potato, 1 beaten egg, ¼ cup finely chopped spinach, 1 tsp lemon juice, ¼ tsp sweet paprika, and a pinch of garlic powder. No salt. Fold in the salmon so some flakes still show. Stir in ⅓ cup fine breadcrumbs or ground oats, plus a spoon more if the mix slumps. It should hold a soft shape.",
+      },
+      {
+        t: "Shape ten flat cakes",
+        d: "Heat the oven to 400°F (200°C). Line a tray with parchment and oil it lightly. With damp hands, form 10 small cakes and flatten them to about ½ inch (1 cm). Flat cooks through and is easier to break than a ball.",
+      },
+      {
+        t: "Bake until set and flaky",
+        d: "Bake 12–15 min, flipping once at the halfway point. Done looks lightly golden, feels set, and breaks to show salmon that is opaque and flaky, not glassy. The center should be hot. Soft inside is what you want. Crisp and dry is too far.",
+      },
+      {
+        t: "Serve it to a 17-month-old",
+        d: "Cool until warm on your lip. Break each cake in half so the round shape is gone. Offer yogurt with a drop of lemon as a dip, and soft broccoli or peas you have mashed lightly so none are whole and firm. Fish is an allergen — this is a known fish if she already eats salmon.",
+      },
+    ],
+  },
+  eggrice: {
+    equipment: [
+      "A wide nonstick pan",
+      "A bowl and a fork",
+      "A spatula",
+    ],
+    prep: [
+      "Use rice that was cooked earlier, cooled quickly, and kept in the fridge. Fresh hot rice turns mushy, and rice left out on the counter is not safe to fry.",
+      "Cook the peas and carrot until a pea mashes. Dice the carrot smaller than a pea.",
+      "Skip soy sauce for her bowl. It is mostly salt.",
+    ],
+    total: "About 20 min",
+    handsOn: "About 15 min",
+    mistakes: [
+      "The egg is still wet: put it back on low heat until no liquid egg remains, then cut it small.",
+      "The peas are whole and firm: mash each one with the back of the spoon. A whole round pea is a choking shape.",
+      "The rice smells sharp or was left out overnight: throw it out. Only reheat rice once, until it is steaming hot all the way through, then cool her bowl to warm.",
+    ],
+    steps: [
+      {
+        t: "Scramble the eggs until set",
+        d: "Heat half of 1 tbsp ghee in a wide pan on medium. Pour in 2 beaten eggs. Scramble into soft ribbons, about 1–2 min, until fully set with no wet shine. Tip them onto a plate and cut into pieces smaller than a pea.",
+      },
+      {
+        t: "Soften the rice and vegetables",
+        d: "Add the rest of the ghee to the pan. Add 1½ cups cooked cooled rice, ½ cup peas and finely diced carrot that are already soft, and a pinch of garlic powder. Stir 3–4 min until the rice is hot through and still soft, not toasted or crisp. No soy sauce and no salt.",
+      },
+      {
+        t: "Fold the egg back in and mash the peas",
+        d: "Return the egg to the pan. If you use spring onion, cut it into tiny pieces, not long strings. Mash the peas with the back of the spoon until none stay whole and firm. The rice should look moist. Add a spoon of water if it is dry.",
+      },
+      {
+        t: "Serve it to a 17-month-old",
+        d: "Cool until warm on your lip. Serve in a small bowl with a spoon. Soft fruit or plain yogurt can sit beside it. Skip soy sauce. If this rice was already reheated once, do not heat it again. No honey.",
+      },
+    ],
+  },
+  pinwheels: {
+    equipment: [
+      "A lined baking tray",
+      "A knife",
+      "An oven at 400°F (200°C)",
+    ],
+    prep: [
+      "Thaw the puff pastry in the fridge until it bends without cracking. Pastry that is warm sticks and tears.",
+      "Chop the spinach very fine and squeeze it dry if it was frozen. Wet spinach makes the spiral soggy.",
+      "Grate the carrot on the small holes.",
+    ],
+    total: "About 35 min",
+    handsOn: "About 15 min",
+    mistakes: [
+      "The pastry baked into hard shards: it went too long or the oven was too hot. For her, tear off any piece that does not squash, and discard the hard flakes. Next time, pull the tray at the earlier end of the time, when the pastry is golden but still bends.",
+      "The spiral unwound: the roll was loose. Roll again more tightly before baking, or press the seam onto the tray.",
+      "Cheese leaked and burned: the cups were overfilled. A thin, even layer is enough.",
+    ],
+    steps: [
+      {
+        t: "Spread the cream cheese",
+        d: "Heat the oven to 400°F (200°C). Line a tray with parchment. Unroll 1 sheet of thawed puff pastry. Spread 3 tbsp softened cream cheese all the way to the edges in a thin layer. No salt.",
+      },
+      {
+        t: "Scatter the filling and roll",
+        d: "Scatter ¾ cup finely chopped spinach, ¼ cup finely grated carrot, and ½ cup shredded mozzarella or mild cheddar in an even layer. Roll up tightly from a long side. If the roll feels soft and slumps, chill it 10 min.",
+      },
+      {
+        t: "Slice and brush",
+        d: "Cut the log into 8 rounds. Lay them cut-side up on the tray. Brush with 1 tbsp melted butter. Skip the egg wash so the only egg is whatever is already in the pastry.",
+      },
+      {
+        t: "Bake until golden but still soft",
+        d: "Bake 16–20 min. Start checking at 16. Done looks puffed and pale gold, and a piece of pastry bends rather than shattering. If the edges are dark and rigid, they are too crisp for her. Cool on the tray until just warm.",
+      },
+      {
+        t: "Serve it to a 17-month-old",
+        d: "Tear her piece into small bites. Squash each bite. Keep the soft pastry and the melted cheese. Put hard, flaky shards aside — those are a choking risk. If you serve cherry tomatoes, quarter them lengthwise. Best the day they are baked. No honey.",
+      },
+    ],
+  },
+  beanpasta: {
+    equipment: [
+      "A pot, for the pasta",
+      "A blender",
+      "A colander",
+    ],
+    prep: [
+      "Rinse the white beans. You will blend them smooth, so no whole bean should survive.",
+      "Chop the broccoli into pieces smaller than a pea, including the stems if they are tender.",
+      "Grate the cheddar before the pasta is done so the sauce does not sit and thicken.",
+    ],
+    total: "About 25 min",
+    handsOn: "About 15 min",
+    mistakes: [
+      "You can see pieces of bean skin: blend longer, and scrape the blender. The sauce should be one color with no lumps.",
+      "The pasta is firm in the center: cook it past the package time until a piece mashes easily. Toddlers need very soft pasta.",
+      "The sauce is thick and gluey: loosen it with the reserved pasta water, a spoon at a time, until it coats and still looks glossy.",
+    ],
+    steps: [
+      {
+        t: "Cook the pasta and broccoli very soft",
+        d: "Boil 1 cup small pasta (mini shells, stars, or elbows) until it is softer than you would eat it, usually a few minutes past the package time. For the last 3–4 min, add 1 cup finely chopped broccoli. Save ½ cup of the cloudy pasta water, then drain. A piece of pasta and a floret should both mash between your fingers.",
+      },
+      {
+        t: "Blend the beans smooth",
+        d: "Blend ½ cup rinsed canned white beans, ½ cup milk, 1 tbsp cream cheese or butter, and a pinch of garlic powder until completely smooth. No skins, no lumps. No salt.",
+      },
+      {
+        t: "Melt the cheddar in",
+        d: "Pour the bean sauce into the pasta pot on low heat. Stir in ½ cup shredded cheddar until it melts and the sauce looks smooth. If it tightens, add a spoon of pasta water.",
+      },
+      {
+        t: "Fold the pasta in",
+        d: "Add the pasta and broccoli. Stir until everything is coated and glossy. Loosen with more pasta water if a spoon stands up in it. Cut any broccoli that is still in a big piece.",
+      },
+      {
+        t: "Serve it to a 17-month-old",
+        d: "Cool until warm on your lip. Her bowl stays plain — a squeeze of lemon is for adult plates. Soft peas, mashed, or lengthwise-quartered tomatoes can sit beside it. No honey.",
+      },
+    ],
+  },
+  quesadilla: {
+    equipment: [
+      "A fork or a masher",
+      "A nonstick skillet",
+      "A knife, for strips",
+    ],
+    prep: [
+      "The sweet potato should already be cooked until it mashes with no firm bits.",
+      "Rinse the black beans. Mash them before they touch the tortilla.",
+      "Use a soft flour tortilla. A stiff or toasted tortilla gets too hard.",
+    ],
+    total: "About 20 min",
+    handsOn: "About 15 min",
+    mistakes: [
+      "A whole bean is still in the filling: mash again. A whole bean is round and firm.",
+      "The tortilla is crisp and shatters: the pan was too hot or it cooked too long. Medium-low and 2–3 min a side should leave it soft-golden and bendy. If it shatters, do not serve those pieces.",
+      "You cut triangles: the point is an awkward bite. Cut 4 strips with flat ends.",
+    ],
+    steps: [
+      {
+        t: "Mash the filling",
+        technique: "cube-sweet-potato",
+        d: "Mash ⅓ cup cooked sweet potato with ¼ cup rinsed black beans, ¼ tsp cumin, and a pinch of garlic powder until you cannot find a whole bean or a lump. Stir and look. No salt.",
+      },
+      {
+        t: "Fill and fold",
+        d: "Spread the mash over half of 1 soft flour tortilla. Scatter ¼ cup shredded cheddar or Monterey Jack. Fold the empty half over and press gently.",
+      },
+      {
+        t: "Cook until the cheese melts and the tortilla still bends",
+        d: "Warm a lightly greased pan on medium-low. Cook the quesadilla 2–3 min a side. Done means the cheese is melted and the tortilla is soft-golden. It should bend, not crack. Rest 2 min.",
+      },
+      {
+        t: "Serve it to a 17-month-old",
+        d: "Cut into 4 strips, not wedges. Cool until warm on your lip. Mashed avocado or plain yogurt is a good dip. Check one more time that no whole bean slipped through. No honey.",
+      },
+    ],
+  },
+  oatbars: {
+    equipment: [
+      "An 8×8-inch pan and parchment",
+      "A mixing bowl",
+      "A fork",
+      "An oven at 350°F (175°C)",
+    ],
+    prep: [
+      "Mash the bananas until smooth. Brown spots mean they are sweet enough without sugar.",
+      "Smash the blueberries flat before they go into the bowl.",
+      "Line the pan so the bars lift out in one piece after they cool.",
+    ],
+    total: "About 35 min, plus cooling",
+    handsOn: "About 10 min",
+    mistakes: [
+      "The bars crumble when you cut them: they were still warm. Cool completely in the pan first.",
+      "A blueberry is still round: press it flat. Whole blueberries are a choking shape until age 4.",
+      "The center is wet and the edges are dark: the oven was hot. Bake at 350°F and start checking at 25 min. Set looks matte in the center and pale gold at the edges.",
+    ],
+    steps: [
+      {
+        t: "Mix the wet ingredients",
+        d: "Heat the oven to 350°F (175°C). Line an 8×8-inch pan with parchment. Mash 2 ripe bananas. Stir in ½ cup plain Greek yogurt, ¼ cup milk, and 1 tsp vanilla if you like. No sugar and no honey.",
+      },
+      {
+        t: "Stir in the oats and smashed berries",
+        d: "Add 1½ cups rolled oats (grind half of them fine first), 1 tsp baking powder, and ½ tsp cinnamon. Stir until no dry oats remain. Flatten ¾ cup blueberries into discs or mash them lightly, then fold them in. No whole rounds.",
+      },
+      {
+        t: "Press and bake until set",
+        d: "Spread the batter in the pan and press it flat with the back of a spoon. Bake 25–28 min. Done looks set in the center and lightly golden at the edges. A crumb from the middle should not look doughy. If it does, bake 3 min more.",
+      },
+      {
+        t: "Serve it to a 17-month-old",
+        d: "Cool completely in the pan, then cut 9 bars and cut each bar into fingers. Squash a crumb — it should give. Check for any berry that puffed back into a round and press it flat. No added sugar and no honey.",
+      },
+    ],
+  },
 };

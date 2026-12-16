@@ -2003,6 +2003,351 @@ export const RECIPES: Recipe[] = [
         "site": "AAP HealthyChildren"
       }
     ]
+  },
+  {
+    "id": "miniidli",
+    "name": "Mini Idli with Mild Sambar Dip",
+    "cat": "Mains",
+    "cuisine": "Indian",
+    "prep": "10 min",
+    "cook": "25 min",
+    "mins": 35,
+    "serves": "12 mini idli",
+    "why": "Soft steamed cakes with a mild dip she can control, instead of sambar poured over.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1½ cups idli batter",
+      "Ghee or oil, for the moulds",
+      "⅓ cup toor dal, rinsed",
+      "1 small tomato, chopped",
+      "¼ cup finely diced carrot or pumpkin",
+      "¼ tsp turmeric",
+      "½ tsp cumin",
+      "1 tsp ghee",
+      "1 pinch mustard seeds (optional)",
+      "A few curry leaves, removed before serving (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Simmer the dip",
+        "d": "Cook the dal, tomato, vegetables, and turmeric in 1½ cups water 15–20 min, until completely soft. Blend smooth and stir in the cumin. No chilli and no sambar powder."
+      },
+      {
+        "t": "Steam the idlis",
+        "d": "Grease mini moulds, fill with batter, and steam 7–8 min until a toothpick comes out clean."
+      },
+      {
+        "t": "Cool and halve",
+        "d": "Rest 3 min, unmould, and halve any larger idli. Fish out every curry leaf."
+      }
+    ],
+    "tip": "Warm, not hot. Dip on the side. The batter is already salted, so add none. No chilli in her portion.",
+    "allergens": "Milk if the ghee is made from butter. Lentils and rice are not top allergens; offer them on their own if she has not had them.",
+    "store": "Idlis keep 2 days in the fridge. Re-steam 2 min. The dip freezes well up to 2 months.",
+    "swap": "Pumpkin instead of carrot in the dip.",
+    "src": "https://www.indianhealthyrecipes.com/idli-sambar-recipe-tiffin-sambar/",
+    "site": "Indian Healthy Recipes",
+    "extra": [
+      {
+        "title": "Foods to avoid giving to young children",
+        "href": "https://www.nhs.uk/conditions/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+        "site": "NHS"
+      }
+    ]
+  },
+  {
+    "id": "salcakes",
+    "name": "Salmon, Sweet Potato and Spinach Cakes",
+    "cat": "Mains",
+    "cuisine": "American",
+    "prep": "15 min",
+    "cook": "15 min",
+    "mins": 35,
+    "serves": "10 small cakes",
+    "why": "Soft salmon cakes held together with sweet potato, broken in half so the round shape is gone.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "6 oz (170 g) cooked salmon, skin and bones removed",
+      "1 cup mashed cooked sweet potato",
+      "1 egg, beaten",
+      "¼ cup finely chopped spinach",
+      "⅓ cup fine breadcrumbs or ground oats",
+      "1 tsp lemon juice",
+      "¼ tsp sweet paprika",
+      "1 pinch garlic powder",
+      "Oil, for the tray"
+    ],
+    "steps": [
+      {
+        "t": "Check for bones",
+        "d": "Flake the salmon and pinch through every flake. Remove skin and every bone."
+      },
+      {
+        "t": "Mix and shape",
+        "d": "Stir the sweet potato, egg, spinach, lemon, and spices. Fold in the salmon and enough crumbs to hold a soft shape. Form 10 flat cakes."
+      },
+      {
+        "t": "Bake",
+        "d": "Bake at 400°F (200°C) for 12–15 min, flipping once, until set, lightly golden, and flaky inside."
+      }
+    ],
+    "tip": "Cool well and break each cake in half. Yogurt dip and mashed peas or soft broccoli beside it.",
+    "allergens": "Fish and egg. Breadcrumbs are wheat; oats contain gluten unless certified gluten-free.",
+    "store": "Freeze cooked cakes up to 2 months. Reheat at 350°F (175°C) until hot through, then cool to warm.",
+    "swap": "Mashed white potato if you are out of sweet potato.",
+    "src": "https://feedingtinybellies.com/salmon-cakes/",
+    "site": "Feeding Tiny Bellies",
+    "extra": [
+      {
+        "title": "How to serve salmon",
+        "href": "https://solidstarts.com/foods/salmon/",
+        "site": "Solid Starts"
+      }
+    ]
+  },
+  {
+    "id": "eggrice",
+    "name": "Veggie Egg Fried Rice",
+    "cat": "Mains",
+    "cuisine": "American",
+    "prep": "5 min",
+    "cook": "15 min",
+    "mins": 20,
+    "serves": "4 toddler portions",
+    "why": "Leftover rice with fully set egg and soft peas and carrot, scooped from a bowl.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1½ cups cooked rice, cooled",
+      "2 eggs, beaten",
+      "½ cup peas and finely diced carrot, cooked soft",
+      "1 tbsp ghee",
+      "1 pinch garlic powder",
+      "1 tbsp finely chopped spring onion (optional)"
+    ],
+    "steps": [
+      {
+        "t": "Set the eggs",
+        "d": "Scramble the eggs in half the ghee until fully set. Cut them into small pieces."
+      },
+      {
+        "t": "Heat the rice",
+        "d": "Stir-fry the rice, peas, carrot, and garlic powder in the rest of the ghee 3–4 min, until hot and still soft."
+      },
+      {
+        "t": "Mash the peas",
+        "d": "Fold the egg back in. Mash the peas so none stay whole. Skip soy sauce."
+      }
+    ],
+    "tip": "Cool to warm and serve with a spoon. Reheat rice only once, until steaming. No soy sauce in her bowl.",
+    "allergens": "Egg. Ghee may contain milk.",
+    "store": "Fridge up to 2 days. Reheat until steaming hot throughout, then cool. Do not reheat rice twice.",
+    "swap": "Finely chopped cooked green beans instead of peas.",
+    "src": "https://solidstarts.com/foods/rice/",
+    "site": "Solid Starts",
+    "extra": [
+      {
+        "title": "How to serve egg",
+        "href": "https://solidstarts.com/foods/egg/",
+        "site": "Solid Starts"
+      }
+    ]
+  },
+  {
+    "id": "pinwheels",
+    "name": "Spinach and Cheese Pinwheels",
+    "cat": "Mains",
+    "cuisine": "American",
+    "prep": "15 min",
+    "cook": "20 min",
+    "mins": 35,
+    "serves": "8 pinwheels",
+    "why": "A spinach and cheese spiral, torn into soft bites with the hard pastry flakes set aside.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1 sheet puff pastry, thawed",
+      "3 tbsp cream cheese, softened",
+      "¾ cup finely chopped spinach, squeezed dry",
+      "¼ cup finely grated carrot",
+      "½ cup shredded mozzarella or mild cheddar",
+      "1 tbsp melted butter"
+    ],
+    "steps": [
+      {
+        "t": "Fill and roll",
+        "d": "Spread the cream cheese on the pastry. Scatter the spinach, carrot, and cheese. Roll tightly from a long side."
+      },
+      {
+        "t": "Slice and bake",
+        "d": "Cut 8 rounds, brush with butter, and bake at 400°F (200°C) for 16–20 min, until golden but still soft enough to bend."
+      },
+      {
+        "t": "Tear",
+        "d": "Cool until just warm. Tear into small pieces and discard any hard flaky shards."
+      }
+    ],
+    "tip": "Only the soft pastry and melted cheese go on her plate. Quarter cherry tomatoes lengthwise if you serve them.",
+    "allergens": "Wheat and milk. Store-bought pastry sometimes contains egg; read the package.",
+    "store": "Best the day they are baked. Fridge up to 3 days. Warm 5 min in a hot oven, then tear and check for hard shards again.",
+    "swap": "Finely chopped cooked broccoli instead of spinach.",
+    "src": "https://solidstarts.com/foods/spinach/",
+    "site": "Solid Starts",
+    "extra": [
+      {
+        "title": "Choking hazards",
+        "href": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+        "site": "CDC"
+      }
+    ]
+  },
+  {
+    "id": "beanpasta",
+    "name": "Cheesy Broccoli Pasta with White Beans",
+    "cat": "Mains",
+    "cuisine": "American",
+    "prep": "5 min",
+    "cook": "20 min",
+    "mins": 25,
+    "serves": "4 toddler portions",
+    "why": "Very soft pasta in a cheese sauce that hides blended white beans.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1 cup small pasta",
+      "1 cup small broccoli florets, finely chopped",
+      "½ cup canned white beans, rinsed",
+      "½ cup milk",
+      "½ cup shredded cheddar",
+      "1 tbsp cream cheese or butter",
+      "1 pinch garlic powder"
+    ],
+    "steps": [
+      {
+        "t": "Boil",
+        "d": "Cook the pasta until very soft, adding the broccoli for the last 3–4 min. Save ½ cup pasta water."
+      },
+      {
+        "t": "Blend",
+        "d": "Blend the beans, milk, cream cheese, and garlic powder until completely smooth."
+      },
+      {
+        "t": "Sauce",
+        "d": "Warm the sauce, melt in the cheddar, and fold in the pasta. Loosen with pasta water."
+      }
+    ],
+    "tip": "Cool to warm. Cut any large broccoli smaller. Her bowl stays plain, without lemon.",
+    "allergens": "Milk and wheat. Beans are not a top allergen; introduce them alone if she has not had them.",
+    "store": "Fridge up to 3 days. Reheat with a splash of milk until hot, then cool to warm.",
+    "swap": "Cannellini or butter beans, still blended smooth.",
+    "src": "https://solidstarts.com/foods/broccoli/",
+    "site": "Solid Starts",
+    "extra": [
+      {
+        "title": "Feeding a one-year-old",
+        "href": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Feeding-and-Nutrition-Your-One-Year-Old.aspx",
+        "site": "AAP HealthyChildren"
+      }
+    ]
+  },
+  {
+    "id": "quesadilla",
+    "name": "Sweet Potato and Black Bean Quesadilla Strips",
+    "cat": "Mains",
+    "cuisine": "Mexican",
+    "prep": "10 min",
+    "cook": "6 min",
+    "mins": 20,
+    "serves": "4 strips",
+    "why": "A soft tortilla strip with mashed sweet potato and beans, and no pointy wedge.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1 soft flour tortilla",
+      "⅓ cup mashed cooked sweet potato",
+      "¼ cup black beans, rinsed",
+      "¼ cup shredded cheddar or Monterey Jack",
+      "¼ tsp cumin",
+      "1 pinch garlic powder",
+      "Butter or oil, for the pan"
+    ],
+    "steps": [
+      {
+        "t": "Mash",
+        "d": "Mash the sweet potato, beans, cumin, and garlic powder until no whole bean remains."
+      },
+      {
+        "t": "Cook",
+        "d": "Spread on half the tortilla, add the cheese, fold, and cook on medium-low 2–3 min a side until the cheese melts and the tortilla still bends."
+      },
+      {
+        "t": "Cut strips",
+        "d": "Rest 2 min and cut into 4 strips."
+      }
+    ],
+    "tip": "Strips, not wedges. Soft-golden, not crisp. Mashed avocado or yogurt for dipping.",
+    "allergens": "Wheat and milk.",
+    "store": "The filling keeps 3–4 days in the fridge. Cook the quesadilla fresh.",
+    "swap": "Mashed pinto beans instead of black beans.",
+    "src": "https://solidstarts.com/foods/sweet-potato/",
+    "site": "Solid Starts",
+    "extra": [
+      {
+        "title": "Choking hazards",
+        "href": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+        "site": "CDC"
+      }
+    ]
+  },
+  {
+    "id": "oatbars",
+    "name": "Blueberry Banana Oat Bars",
+    "cat": "Snacks",
+    "cuisine": "American",
+    "prep": "10 min",
+    "cook": "28 min",
+    "mins": 38,
+    "serves": "9 bars",
+    "why": "A soft oat bar with no added sugar, and blueberries smashed flat.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "2 ripe bananas, mashed",
+      "½ cup plain Greek yogurt",
+      "¼ cup milk",
+      "1 tsp vanilla (optional)",
+      "1½ cups rolled oats, half ground fine",
+      "1 tsp baking powder",
+      "½ tsp cinnamon",
+      "¾ cup blueberries"
+    ],
+    "steps": [
+      {
+        "t": "Mix",
+        "d": "Stir the bananas, yogurt, milk, and vanilla. Add the oats, baking powder, and cinnamon."
+      },
+      {
+        "t": "Add berries",
+        "d": "Flatten or mash the blueberries and fold them in. Press into a lined 8×8-inch pan."
+      },
+      {
+        "t": "Bake",
+        "d": "Bake at 350°F (175°C) for 25–28 min, until set and lightly golden at the edges. Cool completely, then cut into fingers."
+      }
+    ],
+    "tip": "No added sugar and no honey. Every blueberry should be a flat disc, not a whole round.",
+    "allergens": "Milk. Oats contain gluten unless the package says certified gluten-free.",
+    "store": "Fridge up to 4 days, or freeze up to 2 months with parchment between bars.",
+    "swap": "Mashed raspberries instead of blueberries.",
+    "src": "https://www.yummytoddlerfood.com/baked-oatmeal-cups/",
+    "site": "Yummy Toddler Food",
+    "extra": [
+      {
+        "title": "How to serve blueberries",
+        "href": "https://solidstarts.com/foods/blueberries/",
+        "site": "Solid Starts"
+      },
+      {
+        "title": "How to serve banana",
+        "href": "https://solidstarts.com/foods/banana/",
+        "site": "Solid Starts"
+      }
+    ]
   }
 ];
 
