@@ -1,4 +1,4 @@
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { GUIDES } from "../data/guides";
 import { STEP_PHOTOS } from "../data/stepPhotos";
@@ -9,7 +9,8 @@ import { PHOTOS } from "../generated/photos";
 import { filterRecipes, isChicken } from "./filters";
 import { buildGrocery } from "./grocery";
 import { pickSurprise } from "./surprise";
-import { freshStore, parseBackup } from "./storage";
+import { freshStore, parseBackup, STORAGE_KEY } from "./storage";
+import { APP_VERSION } from "../version";
 import { DAY_IDS, SLOT_IDS } from "../types";
 
 const ORIGINAL = [
@@ -140,5 +141,17 @@ describe("the book", () => {
     for (const id of Object.keys(TECHNIQUES)) {
       expect(existsSync(`public/steps/techniques/${id}.webp`), id).toBe(true);
     }
+  });
+
+  it("keeps saved kitchen data and can tell a stuck page to refresh", () => {
+    expect(STORAGE_KEY).toBe("little-chef-kitchen:v1");
+    expect(APP_VERSION).toMatch(/^\d+\.\d+\.\d+$/);
+    expect(RECIPES.length).toBeGreaterThan(34);
+    const client = readFileSync("src/lib/updates.ts", "utf8");
+    const worker = readFileSync("public/sw-reload.js", "utf8");
+    expect(client).toContain("LITTLE_CHEF_PING");
+    expect(worker).toContain("LITTLE_CHEF_PING");
+    expect(client).not.toMatch(/localStorage\.(get|set|remove|clear)/);
+    expect(worker).not.toMatch(/localStorage\.(get|set|remove|clear)/);
   });
 });

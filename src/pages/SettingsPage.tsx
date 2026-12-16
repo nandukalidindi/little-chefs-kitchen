@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { RECIPES } from "../data/recipes";
 import { useKitchen } from "../state/Kitchen";
+import { APP_VERSION } from "../version";
 
 export function SettingsPage() {
   const kitchen = useKitchen();
@@ -104,6 +106,12 @@ export function SettingsPage() {
         <p className="kicker">Install on iPhone</p>
         <p>Open this site in Safari, tap the Share button, then Add to Home Screen. The icon launches full screen, with its own status bar.</p>
       </section>
+
+      <footer className="app-meta">
+        <p>
+          Version {APP_VERSION} · {RECIPES.length} recipes
+        </p>
+      </footer>
     </div>
   );
 }

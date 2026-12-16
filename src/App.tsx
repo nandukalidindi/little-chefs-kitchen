@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { BrowserRouter, Outlet, Route, Routes, useLocation } from "react-router-dom";
 import { TabBar } from "./components/TabBar";
+import { UpdateToast } from "./components/UpdateToast";
 import { useOnline } from "./lib/useOnline";
 import { CookPage } from "./pages/CookPage";
 import { HomePage } from "./pages/HomePage";
@@ -38,6 +39,7 @@ function Shell() {
         <Outlet />
       </div>
       {cook ? null : <TabBar />}
+      <UpdateToast />
     </div>
   );
 }
