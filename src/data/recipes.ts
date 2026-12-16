@@ -1796,6 +1796,213 @@ export const RECIPES: Recipe[] = [
         "site": "Baby Led Bliss"
       }
     ]
+  },
+  {
+    "id": "berrtoast",
+    "name": "Berry French Toast Sticks",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "5 min",
+    "cook": "10 min",
+    "mins": 15,
+    "serves": "6 sticks",
+    "why": "Soft French toast she can hold, with a warm berry dip instead of syrup.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "2 slices soft whole-wheat or brioche bread",
+      "1 egg",
+      "3 tbsp milk",
+      "¼ tsp cinnamon",
+      "1 tiny drop vanilla (optional)",
+      "1 tsp butter or ghee",
+      "½ cup mixed berries",
+      "1 tbsp water"
+    ],
+    "steps": [
+      {
+        "t": "Cut sticks",
+        "d": "Trim firm crusts. Cut each slice into 3 finger-width sticks."
+      },
+      {
+        "t": "Dip",
+        "d": "Whisk the egg, milk, cinnamon, and vanilla. Dip each stick and lift it out. Do not soak."
+      },
+      {
+        "t": "Mash the berries",
+        "d": "Warm the berries and water 2–3 min, then mash. Flatten every blueberry into a disc."
+      },
+      {
+        "t": "Cook",
+        "d": "Cook in the butter on medium-low, about 2 min a side, until golden and the egg is fully set."
+      }
+    ],
+    "tip": "Cool 2–3 min. Serve sticks with the berry dip. No syrup, no honey, and no whole round berries.",
+    "allergens": "Egg, milk, and wheat.",
+    "store": "Best fresh. Fridge up to 2 days. Re-warm in a dry pan until hot, then cool to warm.",
+    "swap": "All strawberries, sliced thin, if you have no blueberries.",
+    "src": "https://www.yummytoddlerfood.com/easy-french-toast-sticks/",
+    "site": "Yummy Toddler Food",
+    "extra": [
+      {
+        "title": "How to serve blueberries",
+        "href": "https://solidstarts.com/foods/blueberries/",
+        "site": "Solid Starts"
+      },
+      {
+        "title": "Choking hazards",
+        "href": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+        "site": "CDC"
+      }
+    ]
+  },
+  {
+    "id": "oatcakes",
+    "name": "Banana–Blueberry Oat Pancakes",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "8 min",
+    "cook": "12 min",
+    "mins": 20,
+    "serves": "8 mini pancakes",
+    "why": "Naturally sweet oat cakes that hold together, with blueberries smashed flat.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1 ripe banana",
+      "1 egg",
+      "½ cup rolled oats, finely ground",
+      "2 tbsp milk or plain yogurt",
+      "¼ tsp cinnamon",
+      "¼ tsp baking powder",
+      "¼ cup blueberries",
+      "Butter or oil, for the pan"
+    ],
+    "steps": [
+      {
+        "t": "Blend",
+        "d": "Blend the banana, egg, oats, milk, cinnamon, and baking powder until smooth. Rest 5 min."
+      },
+      {
+        "t": "Add berries",
+        "d": "Smash the blueberries into flat discs and fold them in. No whole rounds."
+      },
+      {
+        "t": "Cook",
+        "d": "Spoon 2-tbsp rounds onto a greased pan over medium-low. Cook about 2 min, flip, then 1–2 min more until set."
+      }
+    ],
+    "tip": "Cool slightly. Serve whole if small and soft, or cut into strips. Yogurt for dipping. No syrup and no honey.",
+    "allergens": "Egg and milk. Oats contain gluten unless the package says certified gluten-free.",
+    "store": "Freeze in one layer, then bag, up to 2 months. Toast or microwave from frozen until hot, then cool.",
+    "swap": "Mashed raspberries instead of blueberries.",
+    "src": "https://feedingtinybellies.com/blueberry-oat-pancakes/",
+    "site": "Feeding Tiny Bellies",
+    "extra": [
+      {
+        "title": "How to serve blueberries",
+        "href": "https://solidstarts.com/foods/blueberries/",
+        "site": "Solid Starts"
+      }
+    ]
+  },
+  {
+    "id": "eggstrips",
+    "name": "Cheesy Scrambled Egg Strips with Toast",
+    "cat": "Breakfast",
+    "cuisine": "American",
+    "prep": "3 min",
+    "cook": "7 min",
+    "mins": 10,
+    "serves": "1 toddler",
+    "why": "Soft eggs and cheddar, cut into strips, for a low-appetite morning.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "1–2 eggs",
+      "1 tbsp milk",
+      "2 tbsp shredded cheddar",
+      "1 tsp butter",
+      "1 slice soft bread",
+      "½ ripe banana"
+    ],
+    "steps": [
+      {
+        "t": "Whisk",
+        "d": "Whisk the eggs and milk until the yolks and whites are one color."
+      },
+      {
+        "t": "Scramble low",
+        "d": "Melt the butter on low. Stir the eggs into soft folds for about 2–3 min."
+      },
+      {
+        "t": "Melt the cheese",
+        "d": "Take the pan off the heat, fold in the cheddar, and finish until the egg is fully set with no wet shine."
+      }
+    ],
+    "tip": "Tear the eggs into finger strips. Toast fingers, banana in lengthwise strips. Warm, not hot. No honey.",
+    "allergens": "Egg, milk, and wheat.",
+    "store": "Best eaten straight away. Fridge leftovers up to 1 day. Re-warm gently until hot, then cool.",
+    "swap": "Skip the banana and serve soft pear strips instead.",
+    "src": "https://solidstarts.com/foods/egg/",
+    "site": "Solid Starts",
+    "extra": [
+      {
+        "title": "How to serve bread",
+        "href": "https://solidstarts.com/foods/bread/",
+        "site": "Solid Starts"
+      }
+    ]
+  },
+  {
+    "id": "frittata",
+    "name": "Potato and Egg Frittata Fingers",
+    "cat": "Breakfast",
+    "cuisine": "Spanish",
+    "prep": "10 min",
+    "cook": "25 min",
+    "mins": 35,
+    "serves": "8 fingers",
+    "why": "A soft potato frittata cut into fingers she can hold, warm or at room temperature.",
+    "photo": "Little Chef's Kitchen",
+    "ing": [
+      "2 medium potatoes, peeled and sliced very thin",
+      "2 tbsp olive oil",
+      "4 eggs",
+      "2 tbsp milk",
+      "¼ cup shredded cheddar (optional)",
+      "¼ cup finely chopped spinach (optional)",
+      "1 pinch garlic powder"
+    ],
+    "steps": [
+      {
+        "t": "Soften the potatoes",
+        "d": "Cook the slices in the oil, covered, on low heat 12–15 min, until completely soft. Drain extra oil."
+      },
+      {
+        "t": "Add the eggs",
+        "d": "Whisk the eggs, milk, cheese, spinach, and garlic powder. Pour over the potatoes."
+      },
+      {
+        "t": "Set and slice",
+        "d": "Cover and cook on the lowest heat 8–10 min until the center is just set. Rest 5 min and cut into 8 fingers."
+      }
+    ],
+    "tip": "A strip should squash between your fingers. Egg fully set. Quarter cherry tomatoes lengthwise if you serve them. No honey.",
+    "allergens": "Egg and milk.",
+    "store": "Fridge up to 3 days. Freeze up to 2 months with parchment between strips. Re-warm gently so the egg stays tender.",
+    "swap": "Finely grated zucchini, squeezed dry, instead of spinach.",
+    "src": "https://solidstarts.com/foods/potato/",
+    "site": "Solid Starts",
+    "extra": [
+      {
+        "title": "How to serve egg",
+        "href": "https://solidstarts.com/foods/egg/",
+        "site": "Solid Starts"
+      },
+      {
+        "title": "Choking prevention",
+        "href": "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx",
+        "site": "AAP HealthyChildren"
+      }
+    ]
   }
 ];
 

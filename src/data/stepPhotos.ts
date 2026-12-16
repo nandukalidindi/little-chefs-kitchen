@@ -39,6 +39,10 @@ export const STEP_PHOTOS: Record<string, number> = {
   ragimuffins: 4,
   bark: 3,
   popsicles: 3,
+  berrtoast: 5,
+  oatcakes: 5,
+  eggstrips: 4,
+  frittata: 5,
 };
 
 export function stepPhotoPath(recipeId: string, index: number): string | undefined {
